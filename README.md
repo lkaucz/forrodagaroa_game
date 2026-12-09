@@ -22,3 +22,11 @@ Notas musicais douradas valem +25 pontos. São 3 vidas e o ritmo vai acelerando.
 - `index.html` — o jogo inteiro (HTML + JavaScript, sem dependências)
 - `assets/sprites.py` — desenho dos personagens em pixel art (gera `sprites.json` e as imagens PNG)
 - `assets/forro_da_garoa_sprites.png` — folha com todos os personagens
+
+## Placar online (Supabase)
+No fim da partida o jogador pode enviar a pontuação com um apelido (até 12 caracteres); o **Top 10** aparece na tela de fim de jogo.
+- Banco: projeto Supabase `wcibtrnuzywslstkotcf`, tabela `scores` (script em `supabase/placar.sql`).
+- O site só pode **ler** e **inserir** — editar ou apagar só pelo painel do Supabase (Table Editor).
+- A chave usada no jogo é a *publishable* (pública por natureza). Nunca colocar a chave *secret* / *service_role* aqui.
+- `.github/workflows/manter-placar-ativo.yml` consulta o placar todo dia para o projeto grátis não pausar.
+- Para gerar o `index.html`: `python3 assets/build.py` (lê `assets/supabase_key.txt`).

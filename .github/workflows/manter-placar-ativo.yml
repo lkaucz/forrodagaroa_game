@@ -1,0 +1,15 @@
+# Consulta o placar uma vez por dia para o Supabase (plano grátis) não pausar o projeto por inatividade.
+name: Manter placar ativo
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Consulta o placar no Supabase
+        run: |
+          curl -fsS "https://wcibtrnuzywslstkotcf.supabase.co/rest/v1/scores?select=id&limit=1" \
+            -H "apikey: sb_publishable_DbNu4trAhd58uaQO1gKchA_TBNYk9ey" > /dev/null
+          echo "placar ok"

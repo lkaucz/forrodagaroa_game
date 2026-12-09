@@ -16,10 +16,18 @@
     background:rgba(255,246,228,.16);border:2px solid rgba(255,246,228,.55);color:#fff6e4;
     font:bold 26px monospace;display:flex;align-items:center;justify-content:center}
   .btn.on{background:rgba(255,207,46,.45)}
+  #stage{position:relative}
+  #nick{position:absolute;left:50%;transform:translateX(-50%);display:none;gap:.4em;align-items:center;margin:0}
+  #nick input{font:bold 1em monospace;width:9em;padding:.12em .4em;border:.15em solid #2b1e3f;border-radius:.3em;
+    background:#fff6e4;color:#2b1e3f;outline:none;-webkit-user-select:text;user-select:text}
+  #nick button{font:bold 1em monospace;padding:.12em .6em;border:.15em solid #2b1e3f;border-radius:.3em;
+    background:#ffcf2e;color:#2b1e3f;cursor:pointer}
 </style>
 </head>
 <body>
-<div id="wrap"><canvas id="c"></canvas></div>
+<div id="wrap"><div id="stage"><canvas id="c"></canvas>
+  <form id="nick" autocomplete="off"><input id="nome" maxlength="12" spellcheck="false" enterkeyhint="send"><button type="submit" id="enviar"></button></form>
+</div></div>
 <div id="pad">
   <div class="grp"><div class="btn" data-k="left">◀</div><div class="btn" data-k="right">▶</div></div>
   <div class="grp"><div class="btn" data-k="down">▼</div><div class="btn" data-k="jump">▲</div></div>
@@ -36,13 +44,17 @@ const T = {
        over: 'FIM DO FORRÓ!', pts: 'pontos: ', rec: 'recorde', againK: 'ESPAÇO para jogar de novo',
        againT: 'toque para jogar de novo', backK: 'ESC trocar personagem', backT: '◀ trocar personagem', pause: 'PAUSA',
        mus: 'MÚSICO', vil: 'VILÃO', shadow: 'Sombra',
-       menuK: '← → escolher · ↑ ↓ músico / vilão', menuT: '◀ ▶ escolher · ▼ músico / vilão'},
+       menuK: '← → escolher · ↑ ↓ músico / vilão', menuT: '◀ ▶ escolher · ▼ músico / vilão',
+       top: 'TOP 10', loading: 'carregando placar…', off: 'placar indisponível no momento', first: 'ninguém no placar ainda: seja o primeiro!',
+       sent: 'pontuação enviada!', sendErr: 'erro ao enviar, tente de novo', name: 'seu nome', send: 'Enviar', typing: 'ENTER envia · ESC pula'},
   fr: {sub: 'garde le rythme et esquive tout !', startK: 'ESPACE pour jouer', startT: 'touchez pour jouer',
        ctrlK: '← → marcher · ↑ sauter · ↓ se baisser', ctrlT: '◀ ▶ marcher · ▲ sauter · ▼ se baisser',
        over: 'FIN DU FORRÓ !', pts: 'points : ', rec: 'record', againK: 'ESPACE pour rejouer',
        againT: 'touchez pour rejouer', backK: 'ÉCHAP changer de musicien', backT: '◀ changer de musicien', pause: 'PAUSE',
        mus: 'MUSICIEN', vil: 'MÉCHANT', shadow: 'Ombre',
-       menuK: '← → choisir · ↑ ↓ musicien / méchant', menuT: '◀ ▶ choisir · ▼ musicien / méchant'},
+       menuK: '← → choisir · ↑ ↓ musicien / méchant', menuT: '◀ ▶ choisir · ▼ musicien / méchant',
+       top: 'TOP 10', loading: 'chargement du classement…', off: 'classement indisponible pour le moment', first: 'personne au classement : sois le premier !',
+       sent: 'score envoyé !', sendErr: 'erreur d’envoi, réessaie', name: 'ton nom', send: 'Envoyer', typing: 'ENTRÉE envoie · ÉCHAP passe'},
 }[LANG];
 document.documentElement.lang = LANG === 'pt' ? 'pt-BR' : 'fr';
 
@@ -57,6 +69,8 @@ function fit() {
   const s = Math.min(innerWidth / W, innerHeight / H);
   cv.style.width = (W * s) + 'px'; cv.style.height = (H * s) + 'px';
   ctx.imageSmoothingEnabled = false;
+  const f = document.getElementById('nick');
+  if (f) { f.style.top = (41 * s) + 'px'; f.style.fontSize = (6 * s) + 'px'; }
 }
 addEventListener('resize', fit); fit();
 
@@ -175,6 +189,7 @@ const keys = {left: false, right: false, jump: false, down: false};
 const KEYMAP = {ArrowLeft: 'left', KeyA: 'left', ArrowRight: 'right', KeyD: 'right',
   ArrowUp: 'jump', KeyW: 'jump', Space: 'jump', ArrowDown: 'down', KeyS: 'down'};
 addEventListener('keydown', e => {
+  if (document.activeElement === nomeEl) { if (e.code === 'Escape') nomeEl.blur(); return; }
   if (KEYMAP[e.code]) { keys[KEYMAP[e.code]] = true; e.preventDefault(); }
   if (state === 'menu') {
     if (e.code === 'ArrowLeft' || e.code === 'KeyA') move(-1);
@@ -239,7 +254,7 @@ function start() {
   P = {x: 40, y: GROUND, vy: 0, duck: false, walk: 0, jumpHeld: true};
   obs = []; pops = []; t = 0; bonus = 0; lives = 3; inv = 0; shake = 0; clariAnim = 0; overT = 0;
   Object.assign(timers, {baq: 1.4, zab: 4.5, tri: 12, note: 2.5});
-  paused = false; state = 'play';
+  paused = false; state = 'play'; sent = false; sending = false; sendMsg = ''; myRow = null;
   SFX.ting();
 }
 const score = () => Math.floor(t * 10) + bonus;
@@ -314,7 +329,7 @@ function update(dt) {
       } else if (inv <= 0) {
         lives--; inv = 1.4; shake = .25; o.dead = true; SFX.hit();
         if (lives <= 0) {
-          state = 'over'; overT = 0; shake = .5;
+          state = 'over'; overT = 0; shake = .5; loadTop();
           if (score() > best) { best = score(); try { localStorage.setItem('fdg_best', best); } catch (e) {} }
         }
       }
@@ -460,19 +475,92 @@ function draw(time) {
   if (state === 'over') {
     drawChar(PK(CH[sel]), P.x, GROUND, {duck: true});
     ctx.setTransform(R, 0, 0, R, 0, 0); ctx.fillStyle = 'rgba(43,30,63,.6)'; ctx.fillRect(0, 0, W, H);
-    txt(T.over, W / 2, 58, 16, '#ffcf2e', 'center', OUT);
-    txt(T.pts + score(), W / 2, 82, 9, '#fff6e4');
-    txt(T.rec + ' : ' + best, W / 2, 96, 7, '#fff6e4');
-    if (overT > .6 && Math.floor(overT * 2) % 2 === 0)
-      txt(TOUCH ? T.againT : T.againK, W / 2, 122, 7, '#fff6e4');
+    if (!sbOn()) {
+      txt(T.over, W / 2, 58, 16, '#ffcf2e', 'center', OUT);
+      txt(T.pts + score(), W / 2, 82, 9, '#fff6e4');
+      txt(T.rec + ' : ' + best, W / 2, 96, 7, '#fff6e4');
+      if (overT > .6 && Math.floor(overT * 2) % 2 === 0)
+        txt(TOUCH ? T.againT : T.againK, W / 2, 122, 7, '#fff6e4');
+    } else {
+      txt(T.over, W / 2, 18, 14, '#ffcf2e', 'center', OUT);
+      txt(T.pts + score() + '   ·   ' + T.rec + ' : ' + best, W / 2, 33, 7, '#fff6e4');
+      if (sendMsg) txt(sendMsg, W / 2, 47, 6, '#ffcf2e');
+      board(63);
+      const typing = document.activeElement === nomeEl;
+      if (typing) txt(T.typing, W / 2, 140, 6, '#fff6e4');
+      else if (overT > .6 && Math.floor(overT * 2) % 2 === 0)
+        txt(TOUCH ? T.againT : T.againK, W / 2, 140, 7, '#fff6e4');
+    }
     txt(TOUCH ? T.backT : T.backK, 8, 166, 6, '#f4ad92', 'left');
   }
 }
 
+// ---------------------------------------------------------------- placar online (Supabase)
+const SB = {url: 'https://wcibtrnuzywslstkotcf.supabase.co', key: '__SUPABASE_KEY__'};
+const sbOn = () => !!SB.key && !SB.key.startsWith('__');
+const nickEl = document.getElementById('nick'), nomeEl = document.getElementById('nome');
+nomeEl.placeholder = T.name; document.getElementById('enviar').textContent = T.send;
+try { nomeEl.value = localStorage.getItem('fdg_nome') || ''; } catch (e) {}
+let top10 = null, boardErr = false, sent = false, sending = false, sendMsg = '', myRow = null, formShown = false;
+
+function sbHeaders(extra = {}) {
+  const h = {apikey: SB.key, 'Content-Type': 'application/json', ...extra};
+  if (SB.key.startsWith('eyJ')) h.Authorization = 'Bearer ' + SB.key;   // chave anon antiga (JWT)
+  return h;
+}
+async function loadTop() {
+  if (!sbOn()) return;
+  try {
+    const r = await fetch(`${SB.url}/rest/v1/scores?select=nome,pontos,musico,vilao&order=pontos.desc,created_at.asc&limit=10`,
+      {headers: sbHeaders()});
+    if (!r.ok) throw new Error(r.status);
+    top10 = await r.json(); boardErr = false;
+  } catch (e) { boardErr = true; }
+}
+nickEl.addEventListener('submit', async e => {
+  e.preventDefault();
+  const nome = nomeEl.value.replace(/[\u0000-\u001f\u007f]/g, '').replace(/\s+/g, ' ').trim().slice(0, 12);
+  if (!nome || sending || sent) return;
+  sending = true;
+  try { localStorage.setItem('fdg_nome', nome); } catch (err) {}
+  try {
+    const r = await fetch(`${SB.url}/rest/v1/scores`, {method: 'POST', headers: sbHeaders({Prefer: 'return=minimal'}),
+      body: JSON.stringify({nome, pontos: score(), musico: CH[sel], vilao: villain})});
+    if (!r.ok) throw new Error(r.status);
+    sent = true; myRow = {nome, pontos: score()}; sendMsg = T.sent; nomeEl.blur();
+    SFX.note(); await loadTop();
+  } catch (err) { sendMsg = T.sendErr; }
+  sending = false;
+});
+function syncForm() {
+  const show = sbOn() && state === 'over' && !sent && score() > 0 && overT > .5;
+  if (show !== formShown) {
+    formShown = show; nickEl.style.display = show ? 'flex' : 'none';
+    if (show && !TOUCH) { nomeEl.focus(); nomeEl.select(); }
+    if (!show && document.activeElement === nomeEl) nomeEl.blur();
+  }
+}
+function board(y0) {
+  txt(T.top, W / 2, y0, 7, '#ffcf2e', 'center', OUT);
+  if (!top10) { txt(boardErr ? T.off : T.loading, W / 2, y0 + 22, 6, '#fff6e4'); return; }
+  if (!top10.length) { txt(T.first, W / 2, y0 + 22, 6, '#fff6e4'); return; }
+  let mineShown = false;
+  top10.forEach((r, i) => {
+    const x = i < 5 ? 26 : 170, y = y0 + 12 + (i % 5) * 11;
+    const mine = !mineShown && myRow && r.nome === myRow.nome && r.pontos === myRow.pontos;
+    if (mine) mineShown = true;
+    const c = mine ? '#ffcf2e' : '#fff6e4';
+    txt((i + 1) + '.', x + 10, y, 6, c, 'right');
+    txt(r.nome, x + 14, y, 6, c, 'left');
+    txt(String(r.pontos), x + 124, y, 6, c, 'right');
+  });
+}
+loadTop();
+
 let last = performance.now();
 function loop(now) {
   const dt = Math.min(.05, (now - last) / 1000); last = now;
-  update(dt); draw(now / 1000);
+  update(dt); draw(now / 1000); syncForm();
   requestAnimationFrame(loop);
 }
 requestAnimationFrame(loop);
