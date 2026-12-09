@@ -74,6 +74,13 @@ function mk(rows, pal) {
 const OUT = '#2b1e3f';
 const IMG = {};
 for (const k in SPR) IMG[k] = mk(SPR[k].rows, SPR[k].palette);
+// Clari como jogadora: espelhada, olhando para a direita (como vilã continua olhando para a esquerda)
+IMG.clariP = (() => {
+  const c = document.createElement('canvas'); c.width = IMG.clari.width; c.height = IMG.clari.height;
+  const x = c.getContext('2d'); x.translate(c.width, 0); x.scale(-1, 1); x.drawImage(IMG.clari, 0, 0);
+  return c;
+})();
+const PK = k => k === 'clari' ? 'clariP' : k;
 
 // zabumba seen from the side: round face, red rim, rope lugs, a mark so it visibly rolls
 IMG.zab = (() => {
@@ -404,7 +411,7 @@ function draw(time) {
     txt(T.vil, 266, 62, 6, row === 1 ? OUT : '#8d6a74');
     ctx.fillStyle = OUT;
     for (let y = 58; y < 132; y += 3) ctx.fillRect(213, y, 1, 1);
-    const slot = (k, cx, chosen, focus, disabled) => {
+    const slot = (k, cx, chosen, focus, disabled, player) => {
       if (chosen) {
         ctx.fillStyle = focus ? 'rgba(255,246,228,.6)' : 'rgba(255,246,228,.28)';
         ctx.fillRect(cx - 18, 82, 36, 36);
@@ -416,12 +423,12 @@ function draw(time) {
       ctx.globalAlpha = disabled ? .3 : 1;
       let bob = chosen && focus ? Math.round(Math.sin(time * 6)) : 0;
       if (k === 'sombra') bob += Math.round(Math.sin(time * 3) * 2) - 2;
-      drawChar(k, cx - 11, 112, {bob});
+      drawChar(player ? PK(k) : k, cx - 11, 112, {bob});
       ctx.globalAlpha = 1;
       if (disabled) { txt('✕', cx, 98, 12, '#c8323a'); }
       txt(nameOf(k), cx, 127, 6, chosen ? OUT : '#7d5a66');
     };
-    CH.forEach((k, i) => slot(k, MENU_X[i], i === sel, row === 0, false));
+    CH.forEach((k, i) => slot(k, MENU_X[i], i === sel, row === 0, false, true));
     VIL.forEach((k, i) => slot(k, VIL_MX[i], i === vsel, row === 1, k === CH[sel]));
     const blink = Math.floor(time * 2) % 2 === 0;
     if (blink) txt(TOUCH ? T.startT : T.startK, W / 2, 146, 8, '#fff6e4', 'center', OUT);
@@ -440,7 +447,7 @@ function draw(time) {
   const blink = inv > 0 && Math.floor(inv * 12) % 2 === 0;
   if (!blink && state === 'play') {
     const bob = P.walk ? -Math.round(Math.abs(Math.sin(P.walk * 14))) : 0;
-    drawChar(CH[sel], P.x, P.y, {duck: P.duck, bob});
+    drawChar(PK(CH[sel]), P.x, P.y, {duck: P.duck, bob});
   }
   for (const p of pops) txt(p.s, p.x + 3, p.y, 6, '#fff6e4', 'center', OUT);
   hud();
@@ -450,7 +457,7 @@ function draw(time) {
     txt(T.pause, W / 2, H / 2, 14, '#fff6e4');
   }
   if (state === 'over') {
-    drawChar(CH[sel], P.x, GROUND, {duck: true});
+    drawChar(PK(CH[sel]), P.x, GROUND, {duck: true});
     ctx.setTransform(R, 0, 0, R, 0, 0); ctx.fillStyle = 'rgba(43,30,63,.6)'; ctx.fillRect(0, 0, W, H);
     txt(T.over, W / 2, 58, 16, '#ffcf2e', 'center', OUT);
     txt(T.pts + score(), W / 2, 82, 9, '#fff6e4');
