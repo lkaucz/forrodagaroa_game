@@ -326,7 +326,7 @@ def leo():
 
 
 CHARS = [
-    ("leo", "Violino", leo),
+    ("leo", "Rabeca", leo),
     ("clari", "Clari · triângulo", triangulo),
     ("pandeiro", "Pandeiro", pandeiro),
     ("sanfona", "Sanfona", sanfona),
