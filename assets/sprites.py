@@ -361,7 +361,7 @@ def sombra():
 
 CHARS = [
     ("leo", "Rabeca", leo),
-    ("clari", "Clari", triangulo),
+    ("clari", "Triângulo", triangulo),
     ("pandeiro", "Pandeiro", pandeiro),
     ("sanfona", "Sanfona", sanfona),
     ("sombra", "Sombra", sombra),
