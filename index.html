@@ -25,7 +25,7 @@
   <div class="grp"><div class="btn" data-k="down">▼</div><div class="btn" data-k="jump">▲</div></div>
 </div>
 <script>
-const SPR = {"leo": {"label": "Rabeca", "rows": ["......OOOOOOOOOO......", "....OOCCCCCcCCCCOO....", "...OCCCCCCCcCCCCCCO...", "..OCCCCCCCCcCCCCCCCO..", "..OCCCCCCCCcCCCCCCCO..", "..OddddddddddddddddO..", ".OOOddddddddddddddOOO.", ".OsOSSSOSSSSSSOSSSOsO.", "..OOSSSOSSSSSSOSSSOO..", "..OsSqSSSSSSSSSSqSsO..", "...OSSSSSOmmOSSSSSO...", "....OOSSSSSSSwOOOO....", "......OOTTTTwGGGGGOOOO", ".....OTTTTTwGGNNNNNNNK", "....OTTTTwwOGOGGOGOOSO", "....OTTwwTTTOgggggO.O.", "...OOwwTTTTTTOOOOOO...", "...OSbTTTTTTTTTTOSO...", "....OOPPPPPPPPPPOO....", ".....OPPPPPPPPPPO.....", ".....OPPPPOOPPPPO.....", ".....OPPPO..OPPPO.....", "....OBBBBO..OBBBBO....", "....OOOOOO..OOOOOO...."], "palette": {"O": "#2b1e3f", "S": "#f6c7a1", "s": "#d9a58a", "q": "#f19a8f", "m": "#8a2b3a", "W": "#fff6e4", "P": "#4b4f6a", "B": "#3b2b4a", "C": "#2f3e66", "c": "#4b5d8f", "d": "#1f2945", "T": "#3c6e71", "G": "#b5602a", "g": "#7d3b17", "N": "#2e1c14", "b": "#2b1e3f", "w": "#6b3f22", "K": "#7d3b17"}}, "clari": {"label": "Clari · triângulo", "rows": ["......OOOOOOOOOO......", "....OOHHHHHpHHyHYOy...", "...OHHQHHHpHHHRnYnO...", "..OHHQHHHpHHHHYYNYYO..", "..OHHHHHppHHHHHnYnHO..", "..OHHHHpHHHHHSySYHyO..", "..OHHHpHHSSSSSSSSRHO..", "..OHpSSOSSSSSSOSSHRO..", "..OHpSSOSSSSSSOSSHRO..", ".OHpSqSSSSSSSSSSqSHRO.", ".OHpHSSSSOmmVSSSSSHRO.", ".OHpHOOSSSSSSSSOOHRRO.", ".OpppOXXXXXXXXXXOQRRO.", ".OHpOXXxXXXXXxXXXORRO.", "..vOOCXXXXXXXXXXCOOO..", "..vvOCCCCCXXXCCCCOSVO.", "...OSOCCCcXxXCCCOSOVV.", "...OSOCCCcXXXCCCOSV.V.", "....OOPPPPPXOOPPOOV..V", ".....OPPPPPPPPPPO.V..V", ".....OPPPPOOPPPPO.VVVV", ".....OPPPO..OPPPO.....", "....OBBBBO..OBBBBO....", "....OOOOOO..OOOOOO...."], "palette": {"O": "#2b1e3f", "S": "#f6c7a1", "s": "#d9a58a", "q": "#f19a8f", "m": "#8a2b3a", "W": "#fff6e4", "P": "#4a3b52", "B": "#3b2b4a", "H": "#3b2418", "h": "#d8a25a", "p": "#f3ecd9", "R": "#c8323a", "Q": "#7a2a2e", "Y": "#ffcf2e", "y": "#e8961c", "n": "#7a4418", "N": "#3e2010", "C": "#b6e35a", "c": "#86b33a", "X": "#c0561f", "x": "#e8865c", "V": "#dfe3ec", "v": "#9aa2b4"}}, "pandeiro": {"label": "Pandeiro", "rows": ["......OOOOOOOOOO......", "....OORRRRRRRRRROO....", "...ORRRRRWWWWRRRRRO...", "..ORRRRRRWLLWRRRRRRO..", "..ORRRRRRRRRRRRRRRRO..", "..ODDDDDDDDDDDDDDDDO..", "..OHHSSSSSSSSSSSSHHO..", "..OHHSSOSSSSSSOSSHHO..", "..OHHSSOSSSSSSOSSHHO..", ".OHHSSSSSSSSSSSSSSHHO.", ".OHHSSSSMMMMMMSSSSHHO.", ".OHHHOOSSSmmSSSOOHHHO.", ".OHHHOOTtTTTTtTOOHHHO.", ".OhHOTTTtOOOOtTTTOHhO.", "..OOOTTTTTTTTTTTTOOO..", "....OYOyOYTTTttTTO....", "...OOeEEEeOTTtTTOSO...", "...OeEEEEEeSOTTTOSO...", "...YeEEEEEeYPPPPOO....", "..OSeEEEEEeOPPPPO.....", "....OeEEEeOOPPPPO.....", ".....YOyOY..OPPPO.....", "....OBBBBO..OBBBBO....", "....OOOOOO..OOOOOO...."], "palette": {"O": "#2b1e3f", "S": "#f6c7a1", "s": "#d9a58a", "q": "#f19a8f", "m": "#8a2b3a", "W": "#fff6e4", "P": "#5b5466", "B": "#3b2b4a", "R": "#d8333a", "D": "#9e1f2c", "E": "#e9d3a6", "H": "#a8743e", "h": "#d6a35e", "M": "#7a4f2a", "T": "#7c8455", "t": "#5e6540", "e": "#cdb07c", "Y": "#e6c35e", "y": "#a5803a", "L": "#5aa86a"}}, "sanfona": {"label": "Sanfona", "rows": ["......OO.OOOO.OO......", "....OOhHOHHhHOHhOO....", "...OHhHHHhHHHhHHHhO...", "..OHhHHhHHHhHHhHHhHO..", "..OHHhHHHhHHhHHHhHHO..", "..OHHhSSHHSSHHSShHHO..", "..OHHSSSSSSSSSSSSHHO..", "..OHHSSOSSSSSSOSSHHO..", "..OHSSSOSSSSSSOSSSHO..", "..OHSSSSSSSSSSSSSSHO..", "..OHsSSSSSmmSSSSSsHO..", "....OOssSSSSSSssOO....", "......OOtTTTtTOO......", "..OOOOOOOOOOOOOOOOOO..", "..OAaAOAAAAAAAAOAAAO..", "..OaAAODRDRDRDROAWWO..", ".OSAAaODRDRDRDROAAASO.", ".OSAaAODRDRDRDROAWWSO.", "..OaAAODRDRDRDROAAAO..", "..OAAaOAAAAAAAAOAWWO..", "..OOOOOOOOOOOOOOOOOO..", ".....OPPPO..OPPPO.....", "....OBBBBO..OBBBBO....", "....OOOOOO..OOOOOO...."], "palette": {"O": "#2b1e3f", "S": "#f6c7a1", "s": "#d6a594", "q": "#f19a8f", "m": "#8a2b3a", "W": "#fff6e4", "P": "#3f3a4f", "B": "#3b2b4a", "H": "#2e2220", "h": "#57423b", "T": "#6c7690", "t": "#b6ab92", "A": "#1f6b5a", "a": "#4fc4a0", "R": "#c8323a", "D": "#7e1a26"}}};
+const SPR = {"leo": {"label": "Rabeca", "rows": ["......OOOOOOOOOO......", "....OOCCCCCcCCCCOO....", "...OCCCCCCCcCCCCCCO...", "..OCCCCCCCCcCCCCCCCO..", "..OCCCCCCCCcCCCCCCCO..", "..OddddddddddddddddO..", ".OOOddddddddddddddOOO.", ".OsOSSSOSSSSSSOSSSOsO.", "..OOSSSOSSSSSSOSSSOO..", "..OsSqSSSSSSSSSSqSsO..", "...OSSSSSOmmOSSSSSO...", "....OOSSSSSSSwOOOO....", "......OOTTTTwGGGGGOOOO", ".....OTTTTTwGGNNNNNNNK", "....OTTTTwwOGOGGOGOOSO", "....OTTwwTTTOgggggO.O.", "...OOwwTTTTTTOOOOOO...", "...OSbTTTTTTTTTTOSO...", "....OOPPPPPPPPPPOO....", ".....OPPPPPPPPPPO.....", ".....OPPPPOOPPPPO.....", ".....OPPPO..OPPPO.....", "....OBBBBO..OBBBBO....", "....OOOOOO..OOOOOO...."], "palette": {"O": "#2b1e3f", "S": "#f6c7a1", "s": "#d9a58a", "q": "#f19a8f", "m": "#8a2b3a", "W": "#fff6e4", "P": "#4b4f6a", "B": "#3b2b4a", "C": "#2f3e66", "c": "#4b5d8f", "d": "#1f2945", "T": "#3c6e71", "G": "#b5602a", "g": "#7d3b17", "N": "#2e1c14", "b": "#2b1e3f", "w": "#6b3f22", "K": "#7d3b17"}}, "clari": {"label": "Clari", "rows": ["......OOOOOOOOOO......", "....OOHHHHHpHHyHYOy...", "...OHHQHHHpHHHRnYnO...", "..OHHQHHHpHHHHYYNYYO..", "..OHHHHHppHHHHHnYnHO..", "..OHHHHpHHHHHSySYHyO..", "..OHHHpHHSSSSSSSSRHO..", "..OHpSSOSSSSSSOSSHRO..", "..OHpSSOSSSSSSOSSHRO..", ".OHpSqSSSSSSSSSSqSHRO.", ".OHpHSSSSOmmVSSSSSHRO.", ".OHpHOOSSSSSSSSOOHRRO.", ".OpppOXXXXXXXXXXOQRRO.", ".OHpOXXxXXXXXxXXXORRO.", "..vOOCXXXXXXXXXXCOOO..", "..vvOCCCCCXXXCCCCOSVO.", "...OSOCCCcXxXCCCOSOVV.", "...OSOCCCcXXXCCCOSV.V.", "....OOPPPPPXOOPPOOV..V", ".....OPPPPPPPPPPO.V..V", ".....OPPPPOOPPPPO.VVVV", ".....OPPPO..OPPPO.....", "....OBBBBO..OBBBBO....", "....OOOOOO..OOOOOO...."], "palette": {"O": "#2b1e3f", "S": "#f6c7a1", "s": "#d9a58a", "q": "#f19a8f", "m": "#8a2b3a", "W": "#fff6e4", "P": "#4a3b52", "B": "#3b2b4a", "H": "#3b2418", "h": "#d8a25a", "p": "#f3ecd9", "R": "#c8323a", "Q": "#7a2a2e", "Y": "#ffcf2e", "y": "#e8961c", "n": "#7a4418", "N": "#3e2010", "C": "#b6e35a", "c": "#86b33a", "X": "#c0561f", "x": "#e8865c", "V": "#dfe3ec", "v": "#9aa2b4"}}, "pandeiro": {"label": "Pandeiro", "rows": ["......OOOOOOOOOO......", "....OORRRRRRRRRROO....", "...ORRRRRWWWWRRRRRO...", "..ORRRRRRWLLWRRRRRRO..", "..ORRRRRRRRRRRRRRRRO..", "..ODDDDDDDDDDDDDDDDO..", "..OHHSSSSSSSSSSSSHHO..", "..OHHSSOSSSSSSOSSHHO..", "..OHHSSOSSSSSSOSSHHO..", ".OHHSSSSSSSSSSSSSSHHO.", ".OHHSSSSMMMMMMSSSSHHO.", ".OHHHOOSSSmmSSSOOHHHO.", ".OHHHOOTtTTTTtTOOHHHO.", ".OhHOTTTtOOOOtTTTOHhO.", "..OOOTTTTTTTTTTTTOOO..", "....OYOyOYTTTttTTO....", "...OOeEEEeOTTtTTOSO...", "...OeEEEEEeSOTTTOSO...", "...YeEEEEEeYPPPPOO....", "..OSeEEEEEeOPPPPO.....", "....OeEEEeOOPPPPO.....", ".....YOyOY..OPPPO.....", "....OBBBBO..OBBBBO....", "....OOOOOO..OOOOOO...."], "palette": {"O": "#2b1e3f", "S": "#f6c7a1", "s": "#d9a58a", "q": "#f19a8f", "m": "#8a2b3a", "W": "#fff6e4", "P": "#5b5466", "B": "#3b2b4a", "R": "#d8333a", "D": "#9e1f2c", "E": "#e9d3a6", "H": "#a8743e", "h": "#d6a35e", "M": "#7a4f2a", "T": "#7c8455", "t": "#5e6540", "e": "#cdb07c", "Y": "#e6c35e", "y": "#a5803a", "L": "#5aa86a"}}, "sanfona": {"label": "Sanfona", "rows": ["......OO.OOOO.OO......", "....OOhHOHHhHOHhOO....", "...OHhHHHhHHHhHHHhO...", "..OHhHHhHHHhHHhHHhHO..", "..OHHhHHHhHHhHHHhHHO..", "..OHHhSSHHSSHHSShHHO..", "..OHHSSSSSSSSSSSSHHO..", "..OHHSSOSSSSSSOSSHHO..", "..OHSSSOSSSSSSOSSSHO..", "..OHSSSSSSSSSSSSSSHO..", "..OHsSSSSSmmSSSSSsHO..", "....OOssSSSSSSssOO....", "......OOtTTTtTOO......", "..OOOOOOOOOOOOOOOOOO..", "..OAaAOAAAAAAAAOAAAO..", "..OaAAODRDRDRDROAWWO..", ".OSAAaODRDRDRDROAAASO.", ".OSAaAODRDRDRDROAWWSO.", "..OaAAODRDRDRDROAAAO..", "..OAAaOAAAAAAAAOAWWO..", "..OOOOOOOOOOOOOOOOOO..", ".....OPPPO..OPPPO.....", "....OBBBBO..OBBBBO....", "....OOOOOO..OOOOOO...."], "palette": {"O": "#2b1e3f", "S": "#f6c7a1", "s": "#d6a594", "q": "#f19a8f", "m": "#8a2b3a", "W": "#fff6e4", "P": "#3f3a4f", "B": "#3b2b4a", "H": "#2e2220", "h": "#57423b", "T": "#6c7690", "t": "#b6ab92", "A": "#1f6b5a", "a": "#4fc4a0", "R": "#c8323a", "D": "#7e1a26"}}, "sombra": {"label": "Sombra", "rows": ["......OOOOOOOOOO......", "....OOKKKKKKKKKKOO....", "...OKKKKKKKKKKKKKKO...", "..OKKkkKKKKKKKKKKKKO..", "..OKkKKKKKKKKKKKKKKO..", "..OKKKKKKKKKKKKKKKKO..", "..OKKKKKKKKKKKKKKKKO..", "..OKKKEEKKKKKKEEKKKO..", "..OKKKeEKKKKKKEeKKKO..", "..OKKKKKKKKKKKKKKKKO..", "..OKKKKEEEEEEEEKKKKO..", "..OKKKKKEKEEKEKKKKKO..", "...OKKKKKKKKKKKKKKO...", "..OKKKKKKKKKKKKKKKKO..", ".OKKOKKKKKKKKKKKKOKKO.", "OKKO.OKKKKKKKKKKO.OKKO", ".OO..OKKKKKKKKKKO..OO.", ".....OKKKKKKKKKKO.....", ".....OKKKkKKKKKKO.....", "....OKKKKKKKKKKKKO....", "...OKKKKKKKKKKKKKKO...", "...OKKKKKKKKKKKKKKO...", "...OKO.OKKO.OKKO.OKO..", "....O...OO...OO...O..."], "palette": {"O": "#150d24", "S": "#f6c7a1", "s": "#d9a58a", "q": "#f19a8f", "m": "#8a2b3a", "W": "#fff6e4", "P": "#7d7189", "B": "#3b2b4a", "K": "#2e2147", "k": "#4b3a70", "E": "#ffcf2e", "e": "#ff8a3d"}}};
 
 
 // ---------------------------------------------------------------- textos (fr / pt)
@@ -34,11 +34,15 @@ const T = {
   pt: {sub: 'segura o ritmo e desvia de tudo!', startK: 'ESPAÇO para jogar', startT: 'toque para jogar',
        ctrlK: '← → andar · ↑ pular · ↓ abaixar', ctrlT: '◀ ▶ andar · ▲ pular · ▼ abaixar',
        over: 'FIM DO FORRÓ!', pts: 'pontos: ', rec: 'recorde', againK: 'ESPAÇO para jogar de novo',
-       againT: 'toque para jogar de novo', backK: 'ESC trocar personagem', backT: '◀ trocar personagem', pause: 'PAUSA'},
+       againT: 'toque para jogar de novo', backK: 'ESC trocar personagem', backT: '◀ trocar personagem', pause: 'PAUSA',
+       mus: 'MÚSICO', vil: 'VILÃO', shadow: 'Sombra',
+       menuK: '← → escolher · ↑ ↓ músico / vilão', menuT: '◀ ▶ escolher · ▼ músico / vilão'},
   fr: {sub: 'garde le rythme et esquive tout !', startK: 'ESPACE pour jouer', startT: 'touchez pour jouer',
        ctrlK: '← → marcher · ↑ sauter · ↓ se baisser', ctrlT: '◀ ▶ marcher · ▲ sauter · ▼ se baisser',
        over: 'FIN DU FORRÓ !', pts: 'points : ', rec: 'record', againK: 'ESPACE pour rejouer',
-       againT: 'touchez pour rejouer', backK: 'ÉCHAP changer de musicien', backT: '◀ changer de musicien', pause: 'PAUSE'},
+       againT: 'touchez pour rejouer', backK: 'ÉCHAP changer de musicien', backT: '◀ changer de musicien', pause: 'PAUSE',
+       mus: 'MUSICIEN', vil: 'MÉCHANT', shadow: 'Ombre',
+       menuK: '← → choisir · ↑ ↓ musicien / méchant', menuT: '◀ ▶ choisir · ▼ musicien / méchant'},
 }[LANG];
 document.documentElement.lang = LANG === 'pt' ? 'pt-BR' : 'fr';
 
@@ -98,6 +102,14 @@ IMG.baq = mk([
   '.OOOOOOOOO.',
   'OVVVVVVVVvO',
   '.OOOOOOOOO.'], {O: OUT, V: '#eef1f7', v: '#9aa2b4'});
+IMG.orb = mk([
+  '..OOO..',
+  '.OkKkO.',
+  'OkKKKkO',
+  'OKKEKKO',
+  'OkKKKkO',
+  '.OkKkO.',
+  '..OOO..'], {O: OUT, K: '#3b2a5c', k: '#6b4fa0', E: '#ffcf2e'});
 IMG.tri = mk([
   '.....O.....',
   '....OVO....',
@@ -148,6 +160,7 @@ const SFX = {
   hit: () => beep(120, .25, 'sawtooth', .06, -60),
   note: () => { beep(880, .07, 'square', .03); setTimeout(() => beep(1320, .09, 'square', .03), 70); },
   dum: () => beep(70, .18, 'sine', .12, -20),
+  whoosh: () => beep(260, .22, 'sawtooth', .025, -170),
 };
 
 // ---------------------------------------------------------------- input
@@ -157,8 +170,9 @@ const KEYMAP = {ArrowLeft: 'left', KeyA: 'left', ArrowRight: 'right', KeyD: 'rig
 addEventListener('keydown', e => {
   if (KEYMAP[e.code]) { keys[KEYMAP[e.code]] = true; e.preventDefault(); }
   if (state === 'menu') {
-    if (e.code === 'ArrowLeft' || e.code === 'KeyA') sel = (sel + CH.length - 1) % CH.length;
-    if (e.code === 'ArrowRight' || e.code === 'KeyD') sel = (sel + 1) % CH.length;
+    if (e.code === 'ArrowLeft' || e.code === 'KeyA') move(-1);
+    if (e.code === 'ArrowRight' || e.code === 'KeyD') move(1);
+    if (['ArrowUp', 'ArrowDown', 'KeyW', 'KeyS'].includes(e.code)) row = 1 - row;
     if (e.code === 'Enter' || e.code === 'Space') start();
   } else if (state === 'over' && overT > .6) {
     if (e.code === 'Enter' || e.code === 'Space') start();
@@ -169,7 +183,8 @@ addEventListener('keyup', e => { if (KEYMAP[e.code]) keys[KEYMAP[e.code]] = fals
 document.querySelectorAll('.btn').forEach(b => {
   const k = b.dataset.k;
   const on = e => { e.preventDefault(); keys[k] = true; b.classList.add('on');
-    if (state === 'menu' && (k === 'left' || k === 'right')) sel = (sel + (k === 'left' ? CH.length - 1 : 1)) % CH.length;
+    if (state === 'menu' && (k === 'left' || k === 'right')) move(k === 'left' ? -1 : 1);
+    if (state === 'menu' && k === 'down') row = 1 - row;
     if (state === 'menu' && k === 'jump') start();
     if (state === 'over' && k === 'jump' && overT > .6) start(); };
   const off = e => { e.preventDefault(); keys[k] = false; b.classList.remove('on'); };
@@ -182,26 +197,39 @@ cv.addEventListener('pointerdown', e => {
   if (state === 'menu') {
     CH.forEach((k, i) => {
       const cx = MENU_X[i];
-      if (x > cx - 22 && x < cx + 22 && y > 70 && y < 135) { if (sel === i) start(); else sel = i; }
+      if (x > cx - 20 && x < cx + 20 && y > 64 && y < 134) { row = 0; if (sel === i) start(); else { sel = i; fixVillain(); } }
     });
-    if (y > 140 && y < 162 && x > 110 && x < 210) start();
+    VIL.forEach((k, i) => {
+      const cx = VIL_MX[i];
+      if (x > cx - 20 && x < cx + 20 && y > 64 && y < 134 && k !== CH[sel]) { row = 1; if (vsel === i) start(); else vsel = i; }
+    });
+    if (y > 139 && y < 153 && x > 90 && x < 230) start();
   } else if (state === 'over' && overT > .6) {
     if (x < 110 && y > 150) state = 'menu'; else start();
   }
 });
 
 // ---------------------------------------------------------------- game state
-const CH = ['leo', 'pandeiro', 'sanfona'];
-const MENU_X = [90, 160, 230];
-const CLARI_X = 288;
-let state = 'menu', sel = 0, paused = false;
+const CH = ['leo', 'clari', 'pandeiro', 'sanfona'];
+const VIL = ['clari', 'sombra'];
+const MENU_X = [40, 88, 136, 184];
+const VIL_MX = [242, 290];
+const VIL_X = 288;
+let state = 'menu', sel = 0, vsel = 0, row = 0, villain = 'clari', paused = false;
+const nameOf = k => k === 'sombra' ? T.shadow : SPR[k].label.split(' · ')[0];
+function fixVillain() { if (VIL[vsel] === CH[sel]) vsel = VIL.indexOf('sombra'); }
+function move(d) {
+  if (row === 0) { sel = (sel + CH.length + d) % CH.length; fixVillain(); }
+  else { const n = (vsel + VIL.length + d) % VIL.length; if (VIL[n] !== CH[sel]) vsel = n; }
+}
 let P, obs, pops, t, bonus, lives, inv, shake, clariAnim, overT;
 const timers = {};
 let best = 0;
 try { best = +localStorage.getItem('fdg_best') || 0; } catch (e) {}
 
 function start() {
-  P = {x: 40, y: GROUND, vy: 0, duck: false, walk: 0, jumpHeld: false};
+  fixVillain(); villain = VIL[vsel];
+  P = {x: 40, y: GROUND, vy: 0, duck: false, walk: 0, jumpHeld: true};
   obs = []; pops = []; t = 0; bonus = 0; lives = 3; inv = 0; shake = 0; clariAnim = 0; overT = 0;
   Object.assign(timers, {baq: 1.4, zab: 4.5, tri: 12, note: 2.5});
   paused = false; state = 'play';
@@ -237,9 +265,16 @@ function update(dt) {
   for (const key in timers) timers[key] -= dt;
   if (timers.baq <= 0) {
     const high = Math.random() < .5;
-    obs.push({type: 'baq', x: CLARI_X - 6, y: GROUND - (high ? 20 : 7), vx: -rnd(130, 170) * k, w: 11, h: 3});
+    const vx = -rnd(130, 170) * k;
+    if (villain === 'sombra') {
+      obs.push({type: 'orb', x: VIL_X - 4, y: GROUND - (high ? 21 : 8), vx, w: 7, h: 7});
+      SFX.whoosh();
+    } else {
+      obs.push({type: 'baq', x: VIL_X - 6, y: GROUND - (high ? 20 : 7), vx, w: 11, h: 3});
+      SFX.ting();
+    }
     timers.baq = Math.max(.5, 1.5 - t / 60) * rnd(.75, 1.3);
-    clariAnim = .2; SFX.ting();
+    clariAnim = .2;
   }
   if (timers.zab <= 0) {
     obs.push({type: 'zab', x: W + 8, y: GROUND - 14, vx: -rnd(70, 100) * k, w: 14, h: 14, roll: 0});
@@ -340,6 +375,12 @@ function drawObs(o) {
     ctx.drawImage(IMG.tri, Math.round(o.x), Math.round(o.y));
   } else if (o.type === 'baq') {
     ctx.drawImage(IMG.baq, Math.round(o.x), Math.round(o.y));
+  } else if (o.type === 'orb') {
+    ctx.fillStyle = 'rgba(75,58,112,.55)';
+    ctx.fillRect(Math.round(o.x) + 7, Math.round(o.y) + 2, 5, 3);
+    ctx.fillStyle = 'rgba(75,58,112,.3)';
+    ctx.fillRect(Math.round(o.x) + 12, Math.round(o.y) + 3, 5, 1);
+    ctx.drawImage(IMG.orb, Math.round(o.x), Math.round(o.y));
   } else if (o.type === 'note') {
     ctx.drawImage(IMG.note, Math.round(o.x), Math.round(o.yy ?? o.y));
   }
@@ -357,28 +398,44 @@ function draw(time) {
   scene(time);
 
   if (state === 'menu') {
-    txt('FORRÓ DA GAROA', W / 2, 38, 16, '#fff6e4', 'center', OUT);
-    txt(T.sub, W / 2, 54, 7, OUT);
-    CH.forEach((k, i) => {
-      const cx = MENU_X[i], chosen = i === sel;
+    txt('FORRÓ DA GAROA', W / 2, 24, 16, '#fff6e4', 'center', OUT);
+    txt(T.sub, W / 2, 40, 7, OUT);
+    txt(T.mus, 112, 62, 6, row === 0 ? OUT : '#8d6a74');
+    txt(T.vil, 266, 62, 6, row === 1 ? OUT : '#8d6a74');
+    ctx.fillStyle = OUT;
+    for (let y = 58; y < 132; y += 3) ctx.fillRect(213, y, 1, 1);
+    const slot = (k, cx, chosen, focus, disabled) => {
       if (chosen) {
-        ctx.fillStyle = 'rgba(255,246,228,.55)'; ctx.fillRect(cx - 18, 74, 36, 52);
-        ctx.fillStyle = OUT; ctx.fillRect(cx - 18, 74, 36, 1); ctx.fillRect(cx - 18, 125, 36, 1);
-        ctx.fillRect(cx - 18, 74, 1, 52); ctx.fillRect(cx + 17, 74, 1, 52);
+        ctx.fillStyle = focus ? 'rgba(255,246,228,.6)' : 'rgba(255,246,228,.28)';
+        ctx.fillRect(cx - 18, 82, 36, 36);
+        ctx.fillStyle = OUT;
+        ctx.fillRect(cx - 18, 82, 36, 1); ctx.fillRect(cx - 18, 117, 36, 1);
+        ctx.fillRect(cx - 18, 82, 1, 36); ctx.fillRect(cx + 17, 82, 1, 36);
+        if (focus && Math.floor(time * 3) % 2 === 0) txt('▼', cx, 77, 6, OUT);
       }
-      const bob = chosen ? Math.round(Math.sin(time * 6)) : 0;
-      drawChar(k, cx - 11, 118, {bob});
-      txt(SPR[k].label.split(' · ')[0], cx, 133, 6, chosen ? OUT : '#7d5a66');
-    });
+      ctx.globalAlpha = disabled ? .3 : 1;
+      let bob = chosen && focus ? Math.round(Math.sin(time * 6)) : 0;
+      if (k === 'sombra') bob += Math.round(Math.sin(time * 3) * 2) - 2;
+      drawChar(k, cx - 11, 112, {bob});
+      ctx.globalAlpha = 1;
+      if (disabled) { txt('✕', cx, 98, 12, '#c8323a'); }
+      txt(nameOf(k), cx, 127, 6, chosen ? OUT : '#7d5a66');
+    };
+    CH.forEach((k, i) => slot(k, MENU_X[i], i === sel, row === 0, false));
+    VIL.forEach((k, i) => slot(k, VIL_MX[i], i === vsel, row === 1, k === CH[sel]));
     const blink = Math.floor(time * 2) % 2 === 0;
-    if (blink) txt(TOUCH ? T.startT : T.startK, W / 2, 150, 8, '#fff6e4', 'center', OUT);
-    txt(TOUCH ? T.ctrlT : T.ctrlK, W / 2, 168, 6, '#fff6e4');
-    drawChar('clari', CLARI_X, GROUND, {bob: Math.round(Math.sin(time * 3))});
+    if (blink) txt(TOUCH ? T.startT : T.startK, W / 2, 146, 8, '#fff6e4', 'center', OUT);
+    txt(TOUCH ? T.menuT : T.menuK, W / 2, 161, 5, '#fff6e4');
+    txt(TOUCH ? T.ctrlT : T.ctrlK, W / 2, 171, 5, '#fff6e4');
     return;
   }
 
   // play / over
-  drawChar('clari', CLARI_X, GROUND, {bob: clariAnim > 0 ? -2 : 0});
+  if (villain === 'sombra') {
+    ctx.fillStyle = 'rgba(43,30,63,.22)'; ctx.fillRect(-8, -8, W + 16, H + 16);
+    ctx.fillStyle = 'rgba(21,13,36,.35)'; ctx.fillRect(VIL_X + 4, GROUND - 2, 14, 2);
+    drawChar('sombra', VIL_X, GROUND, {bob: Math.round(Math.sin(time * 3) * 2) - 4 + (clariAnim > 0 ? -2 : 0)});
+  } else drawChar('clari', VIL_X, GROUND, {bob: clariAnim > 0 ? -2 : 0});
   for (const o of obs) drawObs(o);
   const blink = inv > 0 && Math.floor(inv * 12) % 2 === 0;
   if (!blink && state === 'play') {

@@ -324,12 +324,47 @@ def leo():
         "G": "#b5602a", "g": "#7d3b17", "N": "#2e1c14", "b": "#2b1e3f", "w": "#6b3f22", "K": "#7d3b17",
     }
 
+# ---------------------------------------------------------------- Sombra (vilã)
+def sombra():
+    rows = [
+        "......OOOOOOOOOO......",
+        "....OOKKKKKKKKKKOO....",
+        "...OKKKKKKKKKKKKKKO...",
+        "..OKKkkKKKKKKKKKKKKO..",
+        "..OKkKKKKKKKKKKKKKKO..",
+        "..OKKKKKKKKKKKKKKKKO..",
+        "..OKKKKKKKKKKKKKKKKO..",
+        "..OKKKEEKKKKKKEEKKKO..",
+        "..OKKKeEKKKKKKEeKKKO..",
+        "..OKKKKKKKKKKKKKKKKO..",
+        "..OKKKKEEEEEEEEKKKKO..",
+        "..OKKKKKEKEEKEKKKKKO..",
+        "...OKKKKKKKKKKKKKKO...",
+        "..OKKKKKKKKKKKKKKKKO..",
+        ".OKKOKKKKKKKKKKKKOKKO.",
+        "OKKO.OKKKKKKKKKKO.OKKO",
+        ".OO..OKKKKKKKKKKO..OO.",
+        ".....OKKKKKKKKKKO.....",
+        ".....OKKKkKKKKKKO.....",
+        "....OKKKKKKKKKKKKO....",
+        "...OKKKKKKKKKKKKKKO...",
+        "...OKKKKKKKKKKKKKKO...",
+        "...OKO.OKKO.OKKO.OKO..",
+        "....O...OO...OO...O...",
+    ]
+    for i, r in enumerate(rows):
+        assert len(r) == W, (i, len(r))
+    return [list(r) for r in rows], {
+        "O": "#150d24", "K": "#2e2147", "k": "#4b3a70", "E": "#ffcf2e", "e": "#ff8a3d",
+    }
+
 
 CHARS = [
     ("leo", "Rabeca", leo),
-    ("clari", "Clari · triângulo", triangulo),
+    ("clari", "Clari", triangulo),
     ("pandeiro", "Pandeiro", pandeiro),
     ("sanfona", "Sanfona", sanfona),
+    ("sombra", "Sombra", sombra),
 ]
 
 BG = "#f4ad92"

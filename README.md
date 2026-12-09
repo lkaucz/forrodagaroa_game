@@ -1,8 +1,9 @@
 # Forró da Garoa — Desvia! 🪗
 
 Minijogo em pixel art com os músicos do **Forró da Garoa**.
-A Clari arremessa as baquetas do triângulo, zabumbas vêm rolando e triângulos caem do céu —
-escolha seu músico e desvia de tudo!
+Escolha seu músico (Rabeca, Clari, Pandeiro ou Sanfona) e seu vilão:
+a **Clari**, que arremessa as baquetas do triângulo, ou a **Sombra**, que lança bolas de sombra.
+Zabumbas vêm rolando e triângulos caem do céu — desvia de tudo!
 
 **Jogar:** https://lkaucz.github.io/forrodagaroa_game/
 
@@ -13,6 +14,7 @@ escolha seu músico e desvia de tudo!
 | Pular | ↑, W ou Espaço | ▲ |
 | Abaixar | ↓ ou S | ▼ |
 | Pausar | P ou Esc | — |
+| Menu: trocar músico / vilão | ↑ ↓ | ▼ |
 
 Notas musicais douradas valem +25 pontos. São 3 vidas e o ritmo vai acelerando.
 
