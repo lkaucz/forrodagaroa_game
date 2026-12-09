@@ -251,6 +251,7 @@ function hitbox() {
 const overlap = (a, b) => a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y;
 
 function update(dt) {
+  shake = Math.max(0, shake - dt);   // o tremor sempre acaba, em qualquer tela
   if (state === 'over') { overT += dt; return; }
   if (state !== 'play' || paused) return;
   t += dt;
@@ -313,7 +314,7 @@ function update(dt) {
       } else if (inv <= 0) {
         lives--; inv = 1.4; shake = .25; o.dead = true; SFX.hit();
         if (lives <= 0) {
-          state = 'over'; overT = 0;
+          state = 'over'; overT = 0; shake = .5;
           if (score() > best) { best = score(); try { localStorage.setItem('fdg_best', best); } catch (e) {} }
         }
       }
@@ -321,7 +322,7 @@ function update(dt) {
     if (o.x < -24) o.dead = true;
   }
   obs = obs.filter(o => !o.dead);
-  inv = Math.max(0, inv - dt); shake = Math.max(0, shake - dt);
+  inv = Math.max(0, inv - dt);
   for (const p of pops) { p.t -= dt; p.y -= 20 * dt; }
   pops = pops.filter(p => p.t > 0);
 }
