@@ -27,6 +27,21 @@
 <script>
 const SPR = {"leo": {"label": "Violino", "rows": ["......OOOOOOOOOO......", "....OOCCCCCcCCCCOO....", "...OCCCCCCCcCCCCCCO...", "..OCCCCCCCCcCCCCCCCO..", "..OCCCCCCCCcCCCCCCCO..", "..OddddddddddddddddO..", ".OOOddddddddddddddOOO.", ".OsOSSSOSSSSSSOSSSOsO.", "..OOSSSOSSSSSSOSSSOO..", "..OsSqSSSSSSSSSSqSsO..", "...OSSSSSOmmOSSSSSO...", "....OOSSSSSSSwOOOO....", "......OOTTTTwGGGGGOOOO", ".....OTTTTTwGGNNNNNNNK", "....OTTTTwwOGOGGOGOOSO", "....OTTwwTTTOgggggO.O.", "...OOwwTTTTTTOOOOOO...", "...OSbTTTTTTTTTTOSO...", "....OOPPPPPPPPPPOO....", ".....OPPPPPPPPPPO.....", ".....OPPPPOOPPPPO.....", ".....OPPPO..OPPPO.....", "....OBBBBO..OBBBBO....", "....OOOOOO..OOOOOO...."], "palette": {"O": "#2b1e3f", "S": "#f6c7a1", "s": "#d9a58a", "q": "#f19a8f", "m": "#8a2b3a", "W": "#fff6e4", "P": "#4b4f6a", "B": "#3b2b4a", "C": "#2f3e66", "c": "#4b5d8f", "d": "#1f2945", "T": "#3c6e71", "G": "#b5602a", "g": "#7d3b17", "N": "#2e1c14", "b": "#2b1e3f", "w": "#6b3f22", "K": "#7d3b17"}}, "clari": {"label": "Clari · triângulo", "rows": ["......OOOOOOOOOO......", "....OOHHHHHpHHyHYOy...", "...OHHQHHHpHHHRnYnO...", "..OHHQHHHpHHHHYYNYYO..", "..OHHHHHppHHHHHnYnHO..", "..OHHHHpHHHHHSySYHyO..", "..OHHHpHHSSSSSSSSRHO..", "..OHpSSOSSSSSSOSSHRO..", "..OHpSSOSSSSSSOSSHRO..", ".OHpSqSSSSSSSSSSqSHRO.", ".OHpHSSSSOmmVSSSSSHRO.", ".OHpHOOSSSSSSSSOOHRRO.", ".OpppOXXXXXXXXXXOQRRO.", ".OHpOXXxXXXXXxXXXORRO.", "..vOOCXXXXXXXXXXCOOO..", "..vvOCCCCCXXXCCCCOSVO.", "...OSOCCCcXxXCCCOSOVV.", "...OSOCCCcXXXCCCOSV.V.", "....OOPPPPPXOOPPOOV..V", ".....OPPPPPPPPPPO.V..V", ".....OPPPPOOPPPPO.VVVV", ".....OPPPO..OPPPO.....", "....OBBBBO..OBBBBO....", "....OOOOOO..OOOOOO...."], "palette": {"O": "#2b1e3f", "S": "#f6c7a1", "s": "#d9a58a", "q": "#f19a8f", "m": "#8a2b3a", "W": "#fff6e4", "P": "#4a3b52", "B": "#3b2b4a", "H": "#3b2418", "h": "#d8a25a", "p": "#f3ecd9", "R": "#c8323a", "Q": "#7a2a2e", "Y": "#ffcf2e", "y": "#e8961c", "n": "#7a4418", "N": "#3e2010", "C": "#b6e35a", "c": "#86b33a", "X": "#c0561f", "x": "#e8865c", "V": "#dfe3ec", "v": "#9aa2b4"}}, "pandeiro": {"label": "Pandeiro", "rows": ["......OOOOOOOOOO......", "....OORRRRRRRRRROO....", "...ORRRRRWWWWRRRRRO...", "..ORRRRRRWLLWRRRRRRO..", "..ORRRRRRRRRRRRRRRRO..", "..ODDDDDDDDDDDDDDDDO..", "..OHHSSSSSSSSSSSSHHO..", "..OHHSSOSSSSSSOSSHHO..", "..OHHSSOSSSSSSOSSHHO..", ".OHHSSSSSSSSSSSSSSHHO.", ".OHHSSSSMMMMMMSSSSHHO.", ".OHHHOOSSSmmSSSOOHHHO.", ".OHHHOOTtTTTTtTOOHHHO.", ".OhHOTTTtOOOOtTTTOHhO.", "..OOOTTTTTTTTTTTTOOO..", "....OYOyOYTTTttTTO....", "...OOeEEEeOTTtTTOSO...", "...OeEEEEEeSOTTTOSO...", "...YeEEEEEeYPPPPOO....", "..OSeEEEEEeOPPPPO.....", "....OeEEEeOOPPPPO.....", ".....YOyOY..OPPPO.....", "....OBBBBO..OBBBBO....", "....OOOOOO..OOOOOO...."], "palette": {"O": "#2b1e3f", "S": "#f6c7a1", "s": "#d9a58a", "q": "#f19a8f", "m": "#8a2b3a", "W": "#fff6e4", "P": "#5b5466", "B": "#3b2b4a", "R": "#d8333a", "D": "#9e1f2c", "E": "#e9d3a6", "H": "#a8743e", "h": "#d6a35e", "M": "#7a4f2a", "T": "#7c8455", "t": "#5e6540", "e": "#cdb07c", "Y": "#e6c35e", "y": "#a5803a", "L": "#5aa86a"}}, "sanfona": {"label": "Sanfona", "rows": ["......OO.OOOO.OO......", "....OOhHOHHhHOHhOO....", "...OHhHHHhHHHhHHHhO...", "..OHhHHhHHHhHHhHHhHO..", "..OHHhHHHhHHhHHHhHHO..", "..OHHhSSHHSSHHSShHHO..", "..OHHSSSSSSSSSSSSHHO..", "..OHHSSOSSSSSSOSSHHO..", "..OHSSSOSSSSSSOSSSHO..", "..OHSSSSSSSSSSSSSSHO..", "..OHsSSSSSmmSSSSSsHO..", "....OOssSSSSSSssOO....", "......OOtTTTtTOO......", "..OOOOOOOOOOOOOOOOOO..", "..OAaAOAAAAAAAAOAAAO..", "..OaAAODRDRDRDROAWWO..", ".OSAAaODRDRDRDROAAASO.", ".OSAaAODRDRDRDROAWWSO.", "..OaAAODRDRDRDROAAAO..", "..OAAaOAAAAAAAAOAWWO..", "..OOOOOOOOOOOOOOOOOO..", ".....OPPPO..OPPPO.....", "....OBBBBO..OBBBBO....", "....OOOOOO..OOOOOO...."], "palette": {"O": "#2b1e3f", "S": "#f6c7a1", "s": "#d6a594", "q": "#f19a8f", "m": "#8a2b3a", "W": "#fff6e4", "P": "#3f3a4f", "B": "#3b2b4a", "H": "#2e2220", "h": "#57423b", "T": "#6c7690", "t": "#b6ab92", "A": "#1f6b5a", "a": "#4fc4a0", "R": "#c8323a", "D": "#7e1a26"}}};
 
+
+// ---------------------------------------------------------------- textos (fr / pt)
+const LANG = (new URLSearchParams(location.search).get('lang') || (navigator.language || '').slice(0, 2)) === 'pt' ? 'pt' : 'fr';
+const T = {
+  pt: {sub: 'segura o ritmo e desvia de tudo!', startK: 'ESPAÇO para jogar', startT: 'toque para jogar',
+       ctrlK: '← → andar · ↑ pular · ↓ abaixar', ctrlT: '◀ ▶ andar · ▲ pular · ▼ abaixar',
+       over: 'FIM DO FORRÓ!', pts: 'pontos: ', rec: 'recorde', againK: 'ESPAÇO para jogar de novo',
+       againT: 'toque para jogar de novo', backK: 'ESC trocar personagem', backT: '◀ trocar personagem', pause: 'PAUSA'},
+  fr: {sub: 'garde le rythme et esquive tout !', startK: 'ESPACE pour jouer', startT: 'touchez pour jouer',
+       ctrlK: '← → marcher · ↑ sauter · ↓ se baisser', ctrlT: '◀ ▶ marcher · ▲ sauter · ▼ se baisser',
+       over: 'FIN DU FORRÓ !', pts: 'points : ', rec: 'record', againK: 'ESPACE pour rejouer',
+       againT: 'touchez pour rejouer', backK: 'ÉCHAP changer de musicien', backT: '◀ changer de musicien', pause: 'PAUSE'},
+}[LANG];
+document.documentElement.lang = LANG === 'pt' ? 'pt-BR' : 'fr';
+
 // ---------------------------------------------------------------- setup
 const W = 320, H = 180, GROUND = 156, R = 4;
 const cv = document.getElementById('c'), ctx = cv.getContext('2d');
@@ -333,7 +348,7 @@ function drawObs(o) {
 function hud() {
   for (let i = 0; i < 3; i++) ctx.drawImage(i < lives ? IMG.heart : IMG.heart0, 6 + i * 9, 30);
   txt(String(score()).padStart(5, '0'), W - 6, 34, 9, OUT, 'right');
-  txt('recorde ' + best, W - 6, 43, 5, '#6b4a5a', 'right');
+  txt(T.rec + ' ' + best, W - 6, 43, 5, '#6b4a5a', 'right');
 }
 
 function draw(time) {
@@ -343,7 +358,7 @@ function draw(time) {
 
   if (state === 'menu') {
     txt('FORRÓ DA GAROA', W / 2, 38, 16, '#fff6e4', 'center', OUT);
-    txt('segura o ritmo e desvia de tudo!', W / 2, 54, 7, OUT);
+    txt(T.sub, W / 2, 54, 7, OUT);
     CH.forEach((k, i) => {
       const cx = MENU_X[i], chosen = i === sel;
       if (chosen) {
@@ -356,8 +371,8 @@ function draw(time) {
       txt(SPR[k].label.split(' · ')[0], cx, 133, 6, chosen ? OUT : '#7d5a66');
     });
     const blink = Math.floor(time * 2) % 2 === 0;
-    if (blink) txt(TOUCH ? 'toque para jogar' : 'ESPAÇO para jogar', W / 2, 150, 8, '#fff6e4', 'center', OUT);
-    txt(TOUCH ? '◀ ▶ andar · ▲ pular · ▼ abaixar' : '← → andar · ↑ pular · ↓ abaixar', W / 2, 168, 6, '#fff6e4');
+    if (blink) txt(TOUCH ? T.startT : T.startK, W / 2, 150, 8, '#fff6e4', 'center', OUT);
+    txt(TOUCH ? T.ctrlT : T.ctrlK, W / 2, 168, 6, '#fff6e4');
     drawChar('clari', CLARI_X, GROUND, {bob: Math.round(Math.sin(time * 3))});
     return;
   }
@@ -375,17 +390,17 @@ function draw(time) {
 
   if (paused) {
     ctx.setTransform(R, 0, 0, R, 0, 0); ctx.fillStyle = 'rgba(43,30,63,.55)'; ctx.fillRect(0, 0, W, H);
-    txt('PAUSA', W / 2, H / 2, 14, '#fff6e4');
+    txt(T.pause, W / 2, H / 2, 14, '#fff6e4');
   }
   if (state === 'over') {
     drawChar(CH[sel], P.x, GROUND, {duck: true});
     ctx.setTransform(R, 0, 0, R, 0, 0); ctx.fillStyle = 'rgba(43,30,63,.6)'; ctx.fillRect(0, 0, W, H);
-    txt('FIM DO FORRÓ!', W / 2, 58, 16, '#ffcf2e', 'center', OUT);
-    txt('pontos: ' + score(), W / 2, 82, 9, '#fff6e4');
-    txt('recorde: ' + best, W / 2, 96, 7, '#fff6e4');
+    txt(T.over, W / 2, 58, 16, '#ffcf2e', 'center', OUT);
+    txt(T.pts + score(), W / 2, 82, 9, '#fff6e4');
+    txt(T.rec + ' : ' + best, W / 2, 96, 7, '#fff6e4');
     if (overT > .6 && Math.floor(overT * 2) % 2 === 0)
-      txt(TOUCH ? 'toque para jogar de novo' : 'ESPAÇO para jogar de novo', W / 2, 122, 7, '#fff6e4');
-    txt(TOUCH ? '◀ trocar personagem' : 'ESC trocar personagem', 8, 166, 6, '#f4ad92', 'left');
+      txt(TOUCH ? T.againT : T.againK, W / 2, 122, 7, '#fff6e4');
+    txt(TOUCH ? T.backT : T.backK, 8, 166, 6, '#f4ad92', 'left');
   }
 }
 
