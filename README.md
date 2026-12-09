@@ -15,8 +15,18 @@ Zabumbas vêm rolando e triângulos caem do céu — desvia de tudo!
 | Abaixar | ↓ ou S | ▼ |
 | Pausar | P ou Esc | — |
 | Menu: trocar músico / vilão | ↑ ↓ | ▼ |
+| Poder especial | E (ou X / Shift) | ★ |
 
 Notas musicais douradas valem +25 pontos. São 3 vidas e o ritmo vai acelerando.
+
+## Poderes especiais
+Cada músico tem um poder; depois de usar, a barra ★ abaixo dos corações recarrega.
+| Músico | Poder | Efeito | Recarga |
+|---|---|---|---|
+| Triângulo | Triângulo de fogo | explode em fogo (destrói o que está perto) e fica imune por 5 s | 15 s |
+| Rabeca | Teletransporte | reaparece no ponto mais seguro da tela | 8 s |
+| Pandeiro | Pandeiro turbo | 3× mais rápido por 5 s | 14 s |
+| Sanfona | Tempo parado | congela o cenário por 3 s | 14 s |
 
 ## Arquivos
 - `index.html` — o jogo inteiro (HTML + JavaScript, sem dependências)

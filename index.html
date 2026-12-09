@@ -30,7 +30,7 @@
 </div></div>
 <div id="pad">
   <div class="grp"><div class="btn" data-k="left">◀</div><div class="btn" data-k="right">▶</div></div>
-  <div class="grp"><div class="btn" data-k="down">▼</div><div class="btn" data-k="jump">▲</div></div>
+  <div class="grp"><div class="btn" data-k="down">▼</div><div class="btn" data-k="jump">▲</div><div class="btn" data-k="power">★</div></div>
 </div>
 <script>
 const SPR = {"leo": {"label": "Rabeca", "rows": ["......OOOOOOOOOO......", "....OOCCCCCcCCCCOO....", "...OCCCCCCCcCCCCCCO...", "..OCCCCCCCCcCCCCCCCO..", "..OCCCCCCCCcCCCCCCCO..", "..OddddddddddddddddO..", ".OOOddddddddddddddOOO.", ".OsOSSSOSSSSSSOSSSOsO.", "..OOSSSOSSSSSSOSSSOO..", "..OsSqSSSSSSSSSSqSsO..", "...OSSSSSOmmOSSSSSO...", "....OOSSSSSSSwOOOO....", "......OOTTTTwGGGGGOOOO", ".....OTTTTTwGGNNNNNNNK", "....OTTTTwwOGOGGOGOOSO", "....OTTwwTTTOgggggO.O.", "...OOwwTTTTTTOOOOOO...", "...OSbTTTTTTTTTTOSO...", "....OOPPPPPPPPPPOO....", ".....OPPPPPPPPPPO.....", ".....OPPPPOOPPPPO.....", ".....OPPPO..OPPPO.....", "....OBBBBO..OBBBBO....", "....OOOOOO..OOOOOO...."], "palette": {"O": "#2b1e3f", "S": "#f6c7a1", "s": "#d9a58a", "q": "#f19a8f", "m": "#8a2b3a", "W": "#fff6e4", "P": "#4b4f6a", "B": "#3b2b4a", "C": "#2f3e66", "c": "#4b5d8f", "d": "#1f2945", "T": "#3c6e71", "G": "#b5602a", "g": "#7d3b17", "N": "#2e1c14", "b": "#2b1e3f", "w": "#6b3f22", "K": "#7d3b17"}}, "clari": {"label": "Triângulo", "rows": ["......OOOOOOOOOO......", "....OOHHHHHpHHyHYOy...", "...OHHQHHHpHHHRnYnO...", "..OHHQHHHpHHHHYYNYYO..", "..OHHHHHppHHHHHnYnHO..", "..OHHHHpHHHHHSySYHyO..", "..OHHHpHHSSSSSSSSRHO..", "..OHpSSOSSSSSSOSSHRO..", "..OHpSSOSSSSSSOSSHRO..", ".OHpSqSSSSSSSSSSqSHRO.", ".OHpHSSSSOmmVSSSSSHRO.", ".OHpHOOSSSSSSSSOOHRRO.", ".OpppOXXXXXXXXXXOQRRO.", ".OHpOXXxXXXXXxXXXORRO.", "..vOOCXXXXXXXXXXCOOO..", "..vvOCCCCCXXXCCCCOSVO.", "...OSOCCCcXxXCCCOSOVV.", "...OSOCCCcXXXCCCOSV.V.", "....OOPPPPPXOOPPOOV..V", ".....OPPPPPPPPPPO.V..V", ".....OPPPPOOPPPPO.VVVV", ".....OPPPO..OPPPO.....", "....OBBBBO..OBBBBO....", "....OOOOOO..OOOOOO...."], "palette": {"O": "#2b1e3f", "S": "#f6c7a1", "s": "#d9a58a", "q": "#f19a8f", "m": "#8a2b3a", "W": "#fff6e4", "P": "#4a3b52", "B": "#3b2b4a", "H": "#3b2418", "h": "#d8a25a", "p": "#f3ecd9", "R": "#c8323a", "Q": "#7a2a2e", "Y": "#ffcf2e", "y": "#e8961c", "n": "#7a4418", "N": "#3e2010", "C": "#b6e35a", "c": "#86b33a", "X": "#c0561f", "x": "#e8865c", "V": "#dfe3ec", "v": "#9aa2b4"}}, "pandeiro": {"label": "Pandeiro", "rows": ["......OOOOOOOOOO......", "....OORRRRRRRRRROO....", "...ORRRRRWWWWRRRRRO...", "..ORRRRRRWLLWRRRRRRO..", "..ORRRRRRRRRRRRRRRRO..", "..ODDDDDDDDDDDDDDDDO..", "..OHHSSSSSSSSSSSSHHO..", "..OHHSSOSSSSSSOSSHHO..", "..OHHSSOSSSSSSOSSHHO..", ".OHHSSSSSSSSSSSSSSHHO.", ".OHHSSSSMMMMMMSSSSHHO.", ".OHHHOOSSSmmSSSOOHHHO.", ".OHHHOOTtTTTTtTOOHHHO.", ".OhHOTTTtOOOOtTTTOHhO.", "..OOOTTTTTTTTTTTTOOO..", "....OYOyOYTTTttTTO....", "...OOeEEEeOTTtTTOSO...", "...OeEEEEEeSOTTTOSO...", "...YeEEEEEeYPPPPOO....", "..OSeEEEEEeOPPPPO.....", "....OeEEEeOOPPPPO.....", ".....YOyOY..OPPPO.....", "....OBBBBO..OBBBBO....", "....OOOOOO..OOOOOO...."], "palette": {"O": "#2b1e3f", "S": "#f6c7a1", "s": "#d9a58a", "q": "#f19a8f", "m": "#8a2b3a", "W": "#fff6e4", "P": "#5b5466", "B": "#3b2b4a", "R": "#d8333a", "D": "#9e1f2c", "E": "#e9d3a6", "H": "#a8743e", "h": "#d6a35e", "M": "#7a4f2a", "T": "#7c8455", "t": "#5e6540", "e": "#cdb07c", "Y": "#e6c35e", "y": "#a5803a", "L": "#5aa86a"}}, "sanfona": {"label": "Sanfona", "rows": ["......OO.OOOO.OO......", "....OOhHOHHhHOHhOO....", "...OHhHHHhHHHhHHHhO...", "..OHhHHhHHHhHHhHHhHO..", "..OHHhHHHhHHhHHHhHHO..", "..OHHhSSHHSSHHSShHHO..", "..OHHSSSSSSSSSSSSHHO..", "..OHHSSOSSSSSSOSSHHO..", "..OHSSSOSSSSSSOSSSHO..", "..OHSSSSSSSSSSSSSSHO..", "..OHsSSSSSmmSSSSSsHO..", "....OOssSSSSSSssOO....", "......OOtTTTtTOO......", "..OOOOOOOOOOOOOOOOOO..", "..OAaAOAAAAAAAAOAAAO..", "..OaAAODRDRDRDROAWWO..", ".OSAAaODRDRDRDROAAASO.", ".OSAaAODRDRDRDROAWWSO.", "..OaAAODRDRDRDROAAAO..", "..OAAaOAAAAAAAAOAWWO..", "..OOOOOOOOOOOOOOOOOO..", ".....OPPPO..OPPPO.....", "....OBBBBO..OBBBBO....", "....OOOOOO..OOOOOO...."], "palette": {"O": "#2b1e3f", "S": "#f6c7a1", "s": "#d6a594", "q": "#f19a8f", "m": "#8a2b3a", "W": "#fff6e4", "P": "#3f3a4f", "B": "#3b2b4a", "H": "#2e2220", "h": "#57423b", "T": "#6c7690", "t": "#b6ab92", "A": "#1f6b5a", "a": "#4fc4a0", "R": "#c8323a", "D": "#7e1a26"}}, "sombra": {"label": "Sombra", "rows": ["......OOOOOOOOOO......", "....OOKKKKKKKKKKOO....", "...OKKKKKKKKKKKKKKO...", "..OKKkkKKKKKKKKKKKKO..", "..OKkKKKKKKKKKKKKKKO..", "..OKKKKKKKKKKKKKKKKO..", "..OKKKKKKKKKKKKKKKKO..", "..OKKKEEKKKKKKEEKKKO..", "..OKKKeEKKKKKKEeKKKO..", "..OKKKKKKKKKKKKKKKKO..", "..OKKKKEEEEEEEEKKKKO..", "..OKKKKKEKEEKEKKKKKO..", "...OKKKKKKKKKKKKKKO...", "..OKKKKKKKKKKKKKKKKO..", ".OKKOKKKKKKKKKKKKOKKO.", "OKKO.OKKKKKKKKKKO.OKKO", ".OO..OKKKKKKKKKKO..OO.", ".....OKKKKKKKKKKO.....", ".....OKKKkKKKKKKO.....", "....OKKKKKKKKKKKKO....", "...OKKKKKKKKKKKKKKO...", "...OKKKKKKKKKKKKKKO...", "...OKO.OKKO.OKKO.OKO..", "....O...OO...OO...O..."], "palette": {"O": "#150d24", "S": "#f6c7a1", "s": "#d9a58a", "q": "#f19a8f", "m": "#8a2b3a", "W": "#fff6e4", "P": "#7d7189", "B": "#3b2b4a", "K": "#2e2147", "k": "#4b3a70", "E": "#ffcf2e", "e": "#ff8a3d"}}};
@@ -40,7 +40,9 @@ const SPR = {"leo": {"label": "Rabeca", "rows": ["......OOOOOOOOOO......", "....
 const LANG = (new URLSearchParams(location.search).get('lang') || (navigator.language || '').slice(0, 2)) === 'pt' ? 'pt' : 'fr';
 const T = {
   pt: {sub: 'segura o ritmo e desvia de tudo!', startK: 'ESPAÇO para jogar', startT: 'toque para jogar',
-       ctrlK: '← → andar · ↑ pular · ↓ abaixar', ctrlT: '◀ ▶ andar · ▲ pular · ▼ abaixar',
+       ctrlK: '← → andar · ↑ pular · ↓ abaixar · E poder', ctrlT: '◀ ▶ andar · ▲ pular · ▼ abaixar · ★ poder',
+       pw: {clari: 'Triângulo de fogo', leo: 'Teletransporte', pandeiro: 'Pandeiro turbo', sanfona: 'Tempo parado'},
+       pwReadyK: 'E: poder!', pwReadyT: '★: poder!',
        over: 'FIM DO FORRÓ!', pts: 'pontos: ', rec: 'recorde', againK: 'ESPAÇO para jogar de novo',
        againT: 'toque para jogar de novo', backK: 'ESC trocar personagem', backT: '◀ trocar personagem', pause: 'PAUSA',
        mus: 'MÚSICO', vil: 'VILÃO', shadow: 'Sombra',
@@ -48,7 +50,9 @@ const T = {
        top: 'TOP 10', loading: 'carregando placar…', off: 'placar indisponível no momento', first: 'ninguém no placar ainda: seja o primeiro!',
        sent: 'pontuação enviada!', sendErr: 'erro ao enviar, tente de novo', name: 'seu nome', send: 'Enviar', typing: 'ENTER envia · ESC pula'},
   fr: {sub: 'garde le rythme et esquive tout !', startK: 'ESPACE pour jouer', startT: 'touchez pour jouer',
-       ctrlK: '← → marcher · ↑ sauter · ↓ se baisser', ctrlT: '◀ ▶ marcher · ▲ sauter · ▼ se baisser',
+       ctrlK: '← → marcher · ↑ sauter · ↓ se baisser · E pouvoir', ctrlT: '◀ ▶ marcher · ▲ sauter · ▼ se baisser · ★ pouvoir',
+       pw: {clari: 'Triangle de feu', leo: 'Téléportation', pandeiro: 'Pandeiro turbo', sanfona: 'Temps arrêté'},
+       pwReadyK: 'E : pouvoir !', pwReadyT: '★ : pouvoir !',
        over: 'FIN DU FORRÓ !', pts: 'points : ', rec: 'record', againK: 'ESPACE pour rejouer',
        againT: 'touchez pour rejouer', backK: 'ÉCHAP changer de musicien', backT: '◀ changer de musicien', pause: 'PAUSE',
        mus: 'MUSICIEN', vil: 'MÉCHANT', shadow: 'Ombre',
@@ -182,6 +186,10 @@ const SFX = {
   note: () => { beep(880, .07, 'square', .03); setTimeout(() => beep(1320, .09, 'square', .03), 70); },
   dum: () => beep(70, .18, 'sine', .12, -20),
   whoosh: () => beep(260, .22, 'sawtooth', .025, -170),
+  fire: () => { beep(160, .45, 'sawtooth', .07, -110); beep(90, .5, 'square', .04, -40); setTimeout(() => beep(2200, .3, 'triangle', .03), 60); },
+  teleport: () => { beep(500, .18, 'sine', .05, 1300); setTimeout(() => beep(1800, .12, 'sine', .04, -900), 140); },
+  turbo: () => { for (let i = 0; i < 10; i++) setTimeout(() => beep(1800 + (i % 2) * 500, .04, 'square', .02), i * 45); },
+  freeze: () => { [262, 330, 392, 523].forEach((f, i) => setTimeout(() => beep(f, .55, 'triangle', .035), i * 70)); },
 };
 
 // ---------------------------------------------------------------- input
@@ -200,6 +208,7 @@ addEventListener('keydown', e => {
     if (e.code === 'Enter' || e.code === 'Space') start();
     if (e.code === 'Escape') state = 'menu';
   } else if (state === 'play' && (e.code === 'KeyP' || e.code === 'Escape')) paused = !paused;
+  if (state === 'play' && !paused && !e.repeat && ['KeyE', 'KeyX', 'ShiftLeft', 'ShiftRight'].includes(e.code)) usePower();
 });
 addEventListener('keyup', e => { if (KEYMAP[e.code]) keys[KEYMAP[e.code]] = false; });
 document.querySelectorAll('.btn').forEach(b => {
@@ -208,7 +217,8 @@ document.querySelectorAll('.btn').forEach(b => {
     if (state === 'menu' && (k === 'left' || k === 'right')) move(k === 'left' ? -1 : 1);
     if (state === 'menu' && k === 'down') row = 1 - row;
     if (state === 'menu' && k === 'jump') start();
-    if (state === 'over' && k === 'jump' && overT > .6) start(); };
+    if (state === 'over' && k === 'jump' && overT > .6) start();
+    if (state === 'play' && !paused && k === 'power') usePower(); };
   const off = e => { e.preventDefault(); keys[k] = false; b.classList.remove('on'); };
   b.addEventListener('pointerdown', on); b.addEventListener('pointerup', off);
   b.addEventListener('pointercancel', off); b.addEventListener('pointerleave', off);
@@ -245,6 +255,7 @@ function move(d) {
   else { const n = (vsel + VIL.length + d) % VIL.length; if (VIL[n] !== CH[sel]) vsel = n; }
 }
 let P, obs, pops, t, bonus, lives, inv, shake, clariAnim, overT;
+let pw = {cd: 0, active: 0}, immune = 0, freeze = 0, parts = [], banner = null, trail = [];
 const timers = {};
 let best = 0;
 try { best = +localStorage.getItem('fdg_best') || 0; } catch (e) {}
@@ -254,6 +265,7 @@ function start() {
   P = {x: 40, y: GROUND, vy: 0, duck: false, walk: 0, jumpHeld: true};
   obs = []; pops = []; t = 0; bonus = 0; lives = 3; inv = 0; shake = 0; clariAnim = 0; overT = 0;
   Object.assign(timers, {baq: 1.4, zab: 4.5, tri: 12, note: 2.5});
+  pw = {cd: 0, active: 0}; immune = 0; freeze = 0; parts = []; banner = null; trail = [];
   paused = false; state = 'play'; sent = false; sending = false; sendMsg = ''; myRow = null;
   SFX.ting();
 }
@@ -275,8 +287,14 @@ function update(dt) {
   // player
   const onGround = P.y >= GROUND;
   const mv = (keys.right ? 1 : 0) - (keys.left ? 1 : 0);
-  P.x = Math.max(2, Math.min(240, P.x + mv * (P.duck ? 45 : 95) * dt));
-  P.walk = mv && onGround ? P.walk + dt : 0;
+  const turbo = CH[sel] === 'pandeiro' && pw.active > 0 ? 3 : 1;
+  P.x = Math.max(2, Math.min(240, P.x + mv * (P.duck ? 45 : 95) * turbo * dt));
+  P.walk = mv && onGround ? P.walk + dt * turbo : 0;
+  if (turbo > 1) { trail.unshift({x: P.x, y: P.y, duck: P.duck}); trail.length = Math.min(trail.length, 9); } else trail = [];
+  pw.cd = Math.max(0, pw.cd - dt); pw.active = Math.max(0, pw.active - dt); immune = Math.max(0, immune - dt);
+  if (CH[sel] === 'clari' && pw.active > 0 && Math.random() < .5)
+    burst(P.x + 11 + rnd(-8, 8), P.y - rnd(2, 20), FIRE, 1, 20);
+  const frozen = freeze > 0; freeze = Math.max(0, freeze - dt);
   if (keys.jump && onGround && !P.jumpHeld) { P.vy = -300; SFX.jump(); }
   P.jumpHeld = keys.jump;
   P.vy += (keys.down && !onGround ? 1800 : 900) * dt;
@@ -285,7 +303,7 @@ function update(dt) {
   P.duck = keys.down && P.y >= GROUND;
 
   // spawns
-  for (const key in timers) timers[key] -= dt;
+  if (!frozen) for (const key in timers) timers[key] -= dt;
   if (timers.baq <= 0) {
     const high = Math.random() < .5;
     const vx = -rnd(130, 170) * k;
@@ -317,15 +335,20 @@ function update(dt) {
   // move + collide
   const hb = hitbox();
   for (const o of obs) {
-    if (o.vx) o.x += o.vx * dt;
-    if (o.type === 'zab') o.roll += -o.vx * dt;
-    if (o.type === 'tri') { o.y += o.vy * dt; o.vy += 60 * dt; if (o.y + o.h >= GROUND) { o.dead = true; SFX.ting(); } }
-    if (o.type === 'note') o.yy = o.y + Math.sin(t * 4 + o.ph) * 3;
+    if (!frozen) {
+      if (o.vx) o.x += o.vx * dt;
+      if (o.type === 'zab') o.roll += -o.vx * dt;
+      if (o.type === 'tri') { o.y += o.vy * dt; o.vy += 60 * dt; if (o.y + o.h >= GROUND) { o.dead = true; SFX.ting(); } }
+      if (o.type === 'note') o.yy = o.y + Math.sin(t * 4 + o.ph) * 3;
+    }
     const box = {x: o.x + 1, y: (o.yy ?? o.y) + 1, w: o.w - 2, h: o.h - 2};
     if (!o.dead && overlap(hb, box)) {
       if (o.type === 'note') {
         bonus += 25; o.dead = true; SFX.note();
         pops.push({s: '+25', x: o.x, y: o.yy, t: .8});
+      } else if (immune > 0) {
+        o.dead = true; burst(o.x + o.w / 2, (o.yy ?? o.y) + o.h / 2, CH[sel] === 'clari' ? FIRE : SPARK, 10);
+        bonus += 5; pops.push({s: '+5', x: o.x, y: o.y, t: .6});
       } else if (inv <= 0) {
         lives--; inv = 1.4; shake = .25; o.dead = true; SFX.hit();
         if (lives <= 0) {
@@ -340,6 +363,9 @@ function update(dt) {
   inv = Math.max(0, inv - dt);
   for (const p of pops) { p.t -= dt; p.y -= 20 * dt; }
   pops = pops.filter(p => p.t > 0);
+  for (const q of parts) { q.x += q.vx * dt; q.y += q.vy * dt; q.vy += q.g * dt; q.life -= dt; }
+  parts = parts.filter(q => q.life > 0);
+  if (banner) { banner.t -= dt; if (banner.t <= 0) banner = null; }
 }
 
 // ---------------------------------------------------------------- drawing
@@ -411,6 +437,13 @@ function drawObs(o) {
 
 function hud() {
   for (let i = 0; i < 3; i++) ctx.drawImage(i < lives ? IMG.heart : IMG.heart0, 6 + i * 9, 30);
+  const P0 = POWERS[CH[sel]], ready = pw.cd <= 0;
+  txt('★', 9, 43, 7, ready ? '#ffcf2e' : '#8d7a8f', 'center', ready ? OUT : null);
+  ctx.fillStyle = OUT; ctx.fillRect(15, 40, 32, 6);
+  ctx.fillStyle = '#5d4a66'; ctx.fillRect(16, 41, 30, 4);
+  if (pw.active > 0) { ctx.fillStyle = '#f28c28'; ctx.fillRect(16, 41, Math.round(30 * pw.active / P0.dur), 4); }
+  else { ctx.fillStyle = ready ? '#ffcf2e' : '#b6a14a'; ctx.fillRect(16, 41, Math.round(30 * (1 - pw.cd / P0.cd)), 4); }
+  if (ready && Math.floor(t * 3) % 2 === 0) txt(TOUCH ? T.pwReadyT : T.pwReadyK, 51, 43, 5, OUT, 'left');
   txt(String(score()).padStart(5, '0'), W - 6, 34, 9, OUT, 'right');
   txt(T.rec + ' ' + best, W - 6, 43, 5, '#6b4a5a', 'right');
 }
@@ -446,6 +479,7 @@ function draw(time) {
     };
     CH.forEach((k, i) => slot(k, MENU_X[i], i === sel, row === 0, false, true));
     VIL.forEach((k, i) => slot(k, VIL_MX[i], i === vsel, row === 1, k === CH[sel]));
+    txt('★ ' + T.pw[CH[sel]], 112, 136, 5, OUT);
     const blink = Math.floor(time * 2) % 2 === 0;
     if (blink) txt(TOUCH ? T.startT : T.startK, W / 2, 146, 8, '#fff6e4', 'center', OUT);
     txt(TOUCH ? T.menuT : T.menuK, W / 2, 161, 5, '#fff6e4');
@@ -460,12 +494,29 @@ function draw(time) {
     drawChar('sombra', VIL_X, GROUND, {bob: Math.round(Math.sin(time * 3) * 2) - 4 + (clariAnim > 0 ? -2 : 0)});
   } else drawChar('clari', VIL_X, GROUND, {bob: clariAnim > 0 ? -2 : 0});
   for (const o of obs) drawObs(o);
+  if (freeze > 0 && state === 'play') {
+    ctx.fillStyle = 'rgba(120,170,230,.28)'; ctx.fillRect(-8, -8, W + 16, H + 16);
+    ctx.fillStyle = 'rgba(230,245,255,.5)';
+    for (let i = 0; i < 24; i++) ctx.fillRect((i * 53 + 17) % W, (i * 37 + 11) % (GROUND - 30) + 20, 1, 1);
+  }
   const blink = inv > 0 && Math.floor(inv * 12) % 2 === 0;
   if (!blink && state === 'play') {
     const bob = P.walk ? -Math.round(Math.abs(Math.sin(P.walk * 14))) : 0;
+    trail.forEach((g, i) => { if (i % 3 === 2) { ctx.globalAlpha = .35 - i * .03; drawChar(PK(CH[sel]), g.x, g.y, {duck: g.duck}); } });
+    ctx.globalAlpha = 1;
+    if (CH[sel] === 'clari' && pw.active > 0) {
+      const r = 15 + Math.sin(time * 20) * 1.5;
+      ctx.fillStyle = 'rgba(255,140,40,.22)';
+      ctx.beginPath(); ctx.arc(P.x + 11, P.y - 11, r, 0, 7); ctx.fill();
+    }
     drawChar(PK(CH[sel]), P.x, P.y, {duck: P.duck, bob});
+    if (CH[sel] === 'pandeiro' && pw.active > 0 && Math.floor(time * 16) % 2 === 0) {
+      ctx.fillStyle = '#eef1f7'; ctx.fillRect(Math.round(P.x) + 2, Math.round(P.y) - 9, 2, 2); ctx.fillRect(Math.round(P.x) + 7, Math.round(P.y) - 4, 2, 2);
+    }
   }
+  for (const q of parts) { ctx.fillStyle = q.col; ctx.fillRect(Math.round(q.x), Math.round(q.y), q.s, q.s); }
   for (const p of pops) txt(p.s, p.x + 3, p.y, 6, '#fff6e4', 'center', OUT);
+  if (banner && state === 'play') txt(banner.s, W / 2, 66 - (1.2 - banner.t) * 6, 11, '#ffcf2e', 'center', OUT);
   hud();
 
   if (paused) {
@@ -492,6 +543,55 @@ function draw(time) {
         txt(TOUCH ? T.againT : T.againK, W / 2, 140, 7, '#fff6e4');
     }
     txt(TOUCH ? T.backT : T.backK, 8, 166, 6, '#f4ad92', 'left');
+  }
+}
+
+// ---------------------------------------------------------------- poderes especiais
+const POWERS = {clari: {dur: 5, cd: 15}, leo: {dur: .6, cd: 8}, pandeiro: {dur: 5, cd: 14}, sanfona: {dur: 3, cd: 14}};
+const FIRE = ['#ffcf2e', '#f28c28', '#e8455a', '#fff1a8'];
+const SPARK = ['#eef1f7', '#b3aedb', '#9ad9ff', '#ffcf2e'];
+const TP = ['#c9a8ff', '#9ad9ff', '#fff6e4'];
+function burst(x, y, cols, n, speed = 70) {
+  for (let i = 0; i < n; i++) {
+    const a = Math.random() * Math.PI * 2, v = speed * (.3 + Math.random());
+    parts.push({x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - speed * .3, g: speed * 1.5,
+      life: .35 + Math.random() * .45, col: cols[i % cols.length], s: Math.random() < .3 ? 2 : 1});
+  }
+}
+const danger = o => o.type !== 'note';
+function usePower() {
+  if (!P || pw.cd > 0) return;
+  const who = CH[sel], cfg = POWERS[who];
+  pw.cd = cfg.cd; pw.active = cfg.dur;
+  banner = {s: T.pw[who] + '!', t: 1.2};
+  const cx = P.x + 11, cy = P.y - 12;
+  if (who === 'clari') {                       // explode em fogo + imune 5 s
+    immune = cfg.dur; shake = .2;
+    burst(cx, cy, FIRE, 46, 120);
+    for (const o of obs) if (danger(o) && Math.hypot(o.x + o.w / 2 - cx, (o.yy ?? o.y) + o.h / 2 - cy) < 60) {
+      o.dead = true; burst(o.x + o.w / 2, o.y + o.h / 2, FIRE, 8);
+    }
+    SFX.fire();
+  } else if (who === 'leo') {                  // teletransporte para o ponto mais seguro
+    let bestX = P.x, bestScore = -1;
+    for (let x = 4; x <= 236; x += 6) {
+      if (Math.abs(x - P.x) < 50) continue;
+      let d = 999;
+      for (const o of obs) if (danger(o)) d = Math.min(d, Math.abs(o.x + o.w / 2 - (x + 11)));
+      const sc = Math.min(d, 140) + Math.random() * 6;
+      if (sc > bestScore) { bestScore = sc; bestX = x; }
+    }
+    burst(cx, cy, TP, 24, 60);
+    P.x = bestX; immune = cfg.dur;
+    burst(P.x + 11, cy, TP, 24, 60);
+    SFX.teleport();
+  } else if (who === 'pandeiro') {             // 3x mais rápido por 5 s
+    burst(cx, cy, SPARK, 20, 70);
+    SFX.turbo();
+  } else if (who === 'sanfona') {              // congela o cenário por 3 s
+    freeze = cfg.dur;
+    burst(cx, cy, ['#9ad9ff', '#e6f4ff', '#6fa8dc'], 30, 90);
+    SFX.freeze();
   }
 }
 
