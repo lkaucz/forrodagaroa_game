@@ -1,0 +1,7 @@
+# PNGs individuais gerados por assets/sprites.py (só a folha completa é versionada)
+assets/*_1x.png
+assets/*_10x.png
+
+.DS_Store
+Thumbs.db
+__pycache__/
