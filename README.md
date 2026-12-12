@@ -1,60 +1,63 @@
 # Forró da Garoa — Desvia! 🪗
 
-Minijogo em pixel art com os músicos do **Forró da Garoa**.
-Escolha seu músico (Rabeca, Clari, Pandeiro ou Sanfona) e seu vilão:
-a **Clari**, que arremessa as baquetas do triângulo, ou a **Sombra**, que lança bolas de sombra.
-Zabumbas vêm rolando e triângulos caem do céu — desvia de tudo!
+Pixel-art mini-game starring the musicians of **Forró da Garoa** (*desvia!* means "dodge!").
+Pick your musician (Rabeca, Clari, Pandeiro or Sanfona) and your villain:
+**Clari**, who throws the triangle beaters, or **Sombra** (the Shadow), who throws shadow balls.
+Zabumbas come rolling in and triangles fall from the sky — dodge everything!
 
-**Jogar:** https://lkaucz.github.io/forrodagaroa_game/
+**Play:** https://lkaucz.github.io/forrodagaroa_game/
 
-## Controles
-| Ação | Teclado | Celular |
+The on-screen text is in French by default and in Portuguese when the browser is set to Portuguese
+(or with `?lang=pt` at the end of the address).
+
+## Controls
+| Action | Keyboard | Phone |
 |---|---|---|
-| Andar | ← → ou A D | ◀ ▶ |
-| Pular | ↑, W ou Espaço | ▲ |
-| Abaixar | ↓ ou S | ▼ |
-| Pausar | P ou Esc | — |
-| Menu: trocar músico / vilão | ↑ ↓ | ▼ |
-| Poder especial | E (ou X / Shift) | ★ |
+| Walk | ← → or A D | ◀ ▶ |
+| Jump | ↑, W or Space | ▲ |
+| Crouch | ↓ or S | ▼ |
+| Pause | P or Esc | — |
+| Menu: change musician / villain | ↑ ↓ | ▼ |
+| Special power | E (or X / Shift) | ★ |
 
-Notas musicais douradas valem +25 pontos. São 3 vidas e o ritmo vai acelerando.
+Golden music notes are worth +25 points. You have 3 lives and the pace keeps speeding up.
 
-## Poderes especiais
-Cada músico tem um poder; depois de usar, a barra ★ abaixo dos corações recarrega.
-| Músico | Poder | Efeito | Recarga |
+## Special powers
+Each musician has a power; after using it, the ★ bar under the hearts recharges.
+| Musician | Power | Effect | Recharge |
 |---|---|---|---|
-| Triângulo | Triângulo de fogo | explode em fogo (destrói o que está perto) e fica imune por 5 s | 15 s |
-| Rabeca | Teletransporte | reaparece no ponto mais seguro da tela | 8 s |
-| Pandeiro | Pandeiro turbo | 3× mais rápido por 5 s | 14 s |
-| Sanfona | Tempo parado | congela o cenário por 3 s | 14 s |
+| Clari (triangle) | Fire triangle (*Triângulo de fogo*) | bursts into fire (destroys whatever is close) and is immune for 5 s | 15 s |
+| Rabeca | Teleport (*Teletransporte*) | reappears at the safest spot on the screen | 8 s |
+| Pandeiro | Turbo pandeiro (*Pandeiro turbo*) | 3× faster for 5 s | 14 s |
+| Sanfona | Time stop (*Tempo parado*) | freezes the scene for 3 s | 14 s |
 
-## Arquivos
+## Files
 ```
-index.html                         → o jogo pronto (gerado — não editar à mão)
+index.html                         → the finished game (generated — do not edit by hand)
 assets/
-  game.js                          → código do jogo (JavaScript puro, sem dependências)
-  game_template.html               → estrutura da página: tela, botões do celular e CSS
-  sprites.py                       → desenho dos personagens em pixel art (gera sprites.json e os PNG)
-  sprites.json                     → sprites que o build injeta no game.js
-  forro_da_garoa_sprites.png       → folha com todos os personagens
-  build.py                         → junta template + game.js + sprites + chave num único index.html
-  supabase_key.txt                 → chave publishable do Supabase
-supabase/placar.sql                → criação da tabela do placar
-.github/workflows/manter-placar-ativo.yml → ping diário para o Supabase não pausar
+  game.js                          → game code (plain JavaScript, no dependencies)
+  game_template.html               → page structure: screen, phone buttons and CSS
+  sprites.py                       → pixel-art drawing of the characters (generates sprites.json and the PNGs)
+  sprites.json                     → sprites injected into game.js by the build
+  forro_da_garoa_sprites.png       → sheet with all the characters
+  build.py                         → combines template + game.js + sprites + key into a single index.html
+  supabase_key.txt                 → Supabase publishable key
+supabase/placar.sql                → creates the leaderboard table
+.github/workflows/manter-placar-ativo.yml → daily ping so Supabase doesn't pause the project
 ```
 
-## Como alterar o jogo
-1. Edite `assets/game.js` (regras, textos, sons, poderes), `assets/game_template.html` (layout e CSS) ou `assets/sprites.py` (personagens).
-2. Se mexeu nos sprites: `cd assets && python3 sprites.py` (atualiza `sprites.json` e a folha PNG).
-3. Gere o jogo: `python3 assets/build.py` (funciona de qualquer pasta e grava o `index.html` na raiz).
-4. Teste localmente com `python3 -m http.server` e abra http://localhost:8000
-5. Envie para a `main` — o GitHub Pages publica em 1–2 minutos.
-6. O site [forrodagaroa](https://github.com/lkaucz/forrodagaroa) tem uma cópia do jogo em `jeu/index.html`: copie o `index.html` novo para lá também.
+## Changing the game
+1. Edit `assets/game.js` (rules, text, sounds, powers), `assets/game_template.html` (layout and CSS) or `assets/sprites.py` (characters).
+2. If you changed the sprites: `cd assets && python3 sprites.py` (updates `sprites.json` and the PNG sheet).
+3. Build the game: `python3 assets/build.py` (works from any folder and writes `index.html` at the root).
+4. Test locally with `python3 -m http.server` and open http://localhost:8000
+5. Push to `main` — GitHub Pages publishes it within 1–2 minutes.
+6. The [forrodagaroa](https://github.com/lkaucz/forrodagaroa) website has a copy of the game in `jeu/index.html`: copy the new `index.html` there as well.
 
-## Placar online (Supabase)
-No fim da partida o jogador pode enviar a pontuação com um apelido (até 12 caracteres); o **Top 10** aparece na tela de fim de jogo.
-- Banco: projeto Supabase `wcibtrnuzywslstkotcf`, tabela `scores` (script em `supabase/placar.sql`).
-- O site só pode **ler** e **inserir** — editar ou apagar só pelo painel do Supabase (Table Editor).
-- A chave usada no jogo é a *publishable* (pública por natureza). Nunca colocar a chave *secret* / *service_role* aqui.
-- `.github/workflows/manter-placar-ativo.yml` consulta o placar todo dia para o projeto grátis não pausar.
-- O `build.py` lê a chave de `assets/supabase_key.txt`; sem esse arquivo o jogo é gerado sem placar online.
+## Online leaderboard (Supabase)
+At the end of a game the player can submit the score with a nickname (up to 12 characters); the **Top 10** appears on the game-over screen.
+- Database: Supabase project `wcibtrnuzywslstkotcf`, table `scores` (script in `supabase/placar.sql`).
+- The site can only **read** and **insert** — editing or deleting is done only in the Supabase dashboard (Table Editor).
+- The key used in the game is the *publishable* one (public by design). Never put the *secret* / *service_role* key here.
+- `.github/workflows/manter-placar-ativo.yml` queries the leaderboard every day so the free project doesn't pause.
+- `build.py` reads the key from `assets/supabase_key.txt`; without that file the game is built without the online leaderboard.
