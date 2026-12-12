@@ -32,18 +32,19 @@ Cada músico tem um poder; depois de usar, a barra ★ abaixo dos corações rec
 ```
 index.html                         → o jogo pronto (gerado — não editar à mão)
 assets/
-  game_template.html               → código-fonte do jogo (HTML + JavaScript, sem dependências)
+  game.js                          → código do jogo (JavaScript puro, sem dependências)
+  game_template.html               → estrutura da página: tela, botões do celular e CSS
   sprites.py                       → desenho dos personagens em pixel art (gera sprites.json e os PNG)
-  sprites.json                     → sprites que o build injeta no template
+  sprites.json                     → sprites que o build injeta no game.js
   forro_da_garoa_sprites.png       → folha com todos os personagens
-  build.py                         → junta template + sprites + chave e grava o index.html
+  build.py                         → junta template + game.js + sprites + chave num único index.html
   supabase_key.txt                 → chave publishable do Supabase
 supabase/placar.sql                → criação da tabela do placar
 .github/workflows/manter-placar-ativo.yml → ping diário para o Supabase não pausar
 ```
 
 ## Como alterar o jogo
-1. Edite `assets/game_template.html` (lógica, textos, sons) ou `assets/sprites.py` (personagens).
+1. Edite `assets/game.js` (regras, textos, sons, poderes), `assets/game_template.html` (layout e CSS) ou `assets/sprites.py` (personagens).
 2. Se mexeu nos sprites: `cd assets && python3 sprites.py` (atualiza `sprites.json` e a folha PNG).
 3. Gere o jogo: `python3 assets/build.py` (funciona de qualquer pasta e grava o `index.html` na raiz).
 4. Teste localmente com `python3 -m http.server` e abra http://localhost:8000
